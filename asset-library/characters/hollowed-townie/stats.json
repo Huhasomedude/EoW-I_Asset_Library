@@ -1,0 +1,37 @@
+{
+  "meshes": 14,
+  "vertices": 44292,
+  "triangles": 67416,
+  "height_m": 1.635,
+  "bones": 21,
+  "clips": {
+    "Townie_Idle": {
+      "seconds": 4.0,
+      "loop": true
+    },
+    "Townie_Shamble": {
+      "seconds": 1.6,
+      "loop": true
+    },
+    "Townie_Detect": {
+      "seconds": 0.6,
+      "loop": false
+    },
+    "Townie_Investigate": {
+      "seconds": 3.2,
+      "loop": true
+    },
+    "Townie_Attack": {
+      "seconds": 1.933,
+      "loop": false
+    },
+    "Townie_Hurt": {
+      "seconds": 0.333,
+      "loop": false
+    },
+    "Townie_Death": {
+      "seconds": 1.4,
+      "loop": false
+    }
+  }
+}

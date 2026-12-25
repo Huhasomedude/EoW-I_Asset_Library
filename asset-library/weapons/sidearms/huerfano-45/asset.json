@@ -1,0 +1,14 @@
+{
+  "id": "huerfano-45",
+  "name": "Huerfano .45",
+  "type": "weapon",
+  "status": "prototype",
+  "version": "0.1.0",
+  "author": "Comrade Art",
+  "source": "source/huerfano45.blend",
+  "script": "scripts/build_huerfano45.py",
+  "export": "export/huerfano45.glb",
+  "materials": ["M_Huerfano45"],
+  "licence": "../../../LICENSE.md",
+  "gameContract": { "forward": "+Z", "boreHeight_m": 0.027, "magazineRounds": 7 }
+}

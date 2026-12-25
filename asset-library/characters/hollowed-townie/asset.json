@@ -1,0 +1,14 @@
+{
+  "id": "hollowed-townie",
+  "name": "Hollowed Townie",
+  "type": "character",
+  "status": "prototype",
+  "version": "0.1.0",
+  "author": "Comrade Art",
+  "source": "source/hollowed-townie.blend",
+  "script": "scripts/build_townie.py",
+  "export": "export/hollowed-townie.glb",
+  "materials": ["M_Townie_Skin", "M_Townie_Cloth", "M_Townie_* flats"],
+  "licence": "../../LICENSE.md",
+  "gameContract": { "forward": "+Z", "origin": "ground, between feet" }
+}

@@ -1,0 +1,296 @@
+{
+  "babylon": "9.40.0",
+  "date": "2026-12-25",
+  "passed": 48,
+  "total": 48,
+  "results": [
+    {
+      "asset": "huerfano-45",
+      "name": "node Huerfano45",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node slide",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node barrel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node magazine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node trigger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node hammer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node socket_muzzle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node socket_eject",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node socket_grip_r",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node socket_grip_l",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node socket_magwell",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node socket_sight_rear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node socket_sight_front",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "muzzle points +Z",
+      "pass": true,
+      "detail": "(0.000, 0.027, 0.136)"
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "bore axis 27 mm above origin",
+      "pass": true,
+      "detail": "0.0270"
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "ejection socket on +X (right)",
+      "pass": true,
+      "detail": "(0.017, 0.040, -0.023)"
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "sight line parallel to bore",
+      "pass": true,
+      "detail": "0.0538 / 0.0538"
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "triangles <= 40k",
+      "pass": true,
+      "detail": "26838"
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "single PBR material",
+      "pass": true,
+      "detail": "M_Huerfano45"
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "tangents on all meshes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "skeleton has the 21 contract bones",
+      "pass": true,
+      "detail": "21 unique"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "left hand on -X when facing +Z",
+      "pass": true,
+      "detail": "L (-0.248, 0.836, 0.072)  R (0.236, 0.802, 0.112)"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "faces +Z (head ahead of pelvis)",
+      "pass": true,
+      "detail": "head (-0.012, 1.455, 0.076)"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "triangles <= 70k",
+      "pass": true,
+      "detail": "67416"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "clip Townie_Idle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Idle duration 4s",
+      "pass": true,
+      "detail": "4.000"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Idle moves the rig",
+      "pass": true,
+      "detail": "right hand travels 0.045 m"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "clip Townie_Shamble",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Shamble duration 1.6s",
+      "pass": true,
+      "detail": "1.600"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Shamble moves the rig",
+      "pass": true,
+      "detail": "right hand travels 0.124 m"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "clip Townie_Detect",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Detect duration 0.6s",
+      "pass": true,
+      "detail": "0.600"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Detect moves the rig",
+      "pass": true,
+      "detail": "right hand travels 0.175 m"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "clip Townie_Investigate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Investigate duration 3.2s",
+      "pass": true,
+      "detail": "3.200"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Investigate moves the rig",
+      "pass": true,
+      "detail": "right hand travels 0.196 m"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "clip Townie_Attack",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Attack duration 1.94s",
+      "pass": true,
+      "detail": "1.933"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Attack moves the rig",
+      "pass": true,
+      "detail": "right hand travels 0.847 m"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "clip Townie_Hurt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Hurt duration 0.35s",
+      "pass": true,
+      "detail": "0.333"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Hurt moves the rig",
+      "pass": true,
+      "detail": "right hand travels 0.276 m"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "clip Townie_Death",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Death duration 1.4s",
+      "pass": true,
+      "detail": "1.400"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Death moves the rig",
+      "pass": true,
+      "detail": "right hand travels 0.732 m"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "death ends with head below 0.4 m, forward",
+      "pass": true,
+      "detail": "(-0.108, 0.171, 0.520)"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "attack: hand travels forward at the 0.6-0.74 s strike",
+      "pass": true,
+      "detail": "windup (0.132, 1.632, -0.025) strike (-0.189, 0.880, 0.534)"
+    }
+  ]
+}

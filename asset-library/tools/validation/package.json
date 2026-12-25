@@ -1,0 +1,7 @@
+{
+  "name": "eow-asset-validation",
+  "private": true,
+  "type": "module",
+  "scripts": { "validate": "node validate.mjs", "render": "node render.mjs" },
+  "devDependencies": { "@babylonjs/core": "9.40.0", "@babylonjs/loaders": "9.40.0", "esbuild": "^0.25.0", "playwright": "^1.50.0" }
+}
