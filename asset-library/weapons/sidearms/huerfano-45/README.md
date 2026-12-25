@@ -1,14 +1,15 @@
-# Huerfano .45: prototype P1
+# Huerfano .45: revision P2 (A0.1)
 
-**Not approved. Not integrated.** See `BRIEF.md`; measured numbers are in `stats.json`.
+**Awaiting review. Not approved, not integrated.** See `BRIEF.md`, `stats.json`, `asset.json`.
 
-- Six meshes (`body, slide, barrel, magazine, trigger, hammer`), 7 sockets, one 2048 PBR set, no skeleton or clips.
-- `previews/` are Blender Cycles renders; `previews/babylon/` are the exported GLB in Babylon.js.
+- Nodes: `body, slide, barrel, magazine, trigger, hammer`; stamp meshes `marks_body`, `marks_slide` ride on their parts.
+- One 2048 PBR set plus two flat stamp materials, so lettering stays sharp.
+- `previews/` Babylon.js renders of the export; `previews/blender_*` Cycles renders; `previews/firstperson/` framing study.
+- Maker: Walsen Arms Co. (`../../../walsen-arms/`).
 
 ## Known weaknesses
-
-- Frame and grip are extruded profiles: the grip is flat-sided and needs a sculpted cross-section to feel good in a hand.
-- No hands, so first-person fit is untested.
-- Far less wear variation than a hand-painted asset; the Babylon look is darker and flatter than Cycles and depends on the game's environment lighting.
-- Internal fit (recoil rod, barrel cam, hammer clearance at full slide travel) is not modelled.
-- No LOD. The GLB is large for one pistol (PNG textures); compress to KTX2 later.
+- No hands, so first-person fit and ergonomics are untested with a real grip pose.
+- Grip and guard are generated lofts and extrusions, not hand-sculpted; surfacing has little hand-painted wear.
+- Internal fit (recoil rod, barrel cam, hammer clearance at full travel) is not modelled. No LOD.
+- Textures are PNG; compress to KTX2 before shipping.
+- The muzzle is at z = +0.181 m from the root; Comrade Game's wall pull-back assumes 0.13 m.

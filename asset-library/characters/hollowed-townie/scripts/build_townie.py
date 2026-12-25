@@ -1,4 +1,4 @@
-"""Hollowed Townie - A0 prototype P1: SDF sculpt -> paint -> bake -> rig -> animate -> GLB.
+"""Hollowed Townie - A0.1 revision P2: SDF sculpt -> paint -> bake -> rig -> animate -> GLB.
 
 Run: python build_townie.py   (Env: EOW_QUICK=1, EOW_NORENDER=1, EOW_VIEWS=a,b)
 Space: metres, Z up, faces -Y (Babylon +Z). Character's left = +X.
@@ -87,22 +87,16 @@ EYES = [(-0.0305, -0.0615, 0.0075), (0.0305, -0.0615, 0.0075)]
 face_subs = [(E((s * 0.031, -0.082, 0.008), (0.0215, 0.024, 0.0165)), 0.009) for s in (-1, 1)]                    # deep orbits
 face_subs += [(E((s * 0.049, -0.074, -0.044), (0.010, 0.016, 0.022), rot(0, s * 18, s * 30)), 0.022) for s in (-1, 1)]  # hollow cheeks
 face_subs += [(E((s * 0.082, -0.040, 0.026), (0.010, 0.022, 0.024)), 0.022) for s in (-1, 1)]                     # temples
-face_subs += [(E((0.001, -0.076, -0.0665), (0.0185, 0.030, 0.0158)), 0.006),                                   # open mouth
+face_subs += [(E((0.0022, -0.077, -0.0652), (0.0180, 0.028, 0.0112), HR @ rot(0, 6, 0)), 0.006),                                   # open mouth
               (E((s0 := 0.0075, -0.103, -0.0375), (0.0032, 0.0045, 0.0028)), 0.002),
               (E((-0.0050, -0.102, -0.0378), (0.0032, 0.0045, 0.0028)), 0.002)]
 face_subs += [(E((s * 0.081, 0.006, -0.004), (0.0045, 0.010, 0.017)), 0.003) for s in (-1, 1)]                    # ear bowls
 face_core = blend(skull, face_adds, face_subs)
 
-# heavy upper lids and bags that half-cover the sunken eyes
-lids = []
-for i, (ex, ey, ez) in enumerate(EYES):
-    droop = 0.0002 if i else -0.0014
-    lids.append(chain([H(ex - 0.0135, ey - 0.005, ez + 0.000), H(ex - 0.005, ey - 0.0115, ez + 0.0022 - droop),
-                       H(ex + 0.005, ey - 0.0115, ez + 0.0022 - droop), H(ex + 0.0135, ey - 0.005, ez + 0.000)], [0.0026, 0.0032, 0.0032, 0.0026]))
-    lids.append(chain([H(ex - 0.013, ey - 0.0045, ez - 0.003), H(ex, ey - 0.0105, ez - 0.0068), H(ex + 0.013, ey - 0.0045, ez - 0.003)],
-                      [0.0020, 0.0026, 0.0020]))
-neck = blend(union([capsule(tuple(J["neck"] + V(0, 0.012, -0.03)), H(0, 0.012, -0.040), 0.062, 0.050),
-                    capsule(tuple(J["neck"] + V(0, 0.012, -0.02)), tuple(J["chest"] + V(0, -0.012, 0.075)), 0.066, 0.085)], 0.02),
+neck = blend(union([capsule(tuple(J["neck"] + V(0, 0.012, -0.03)), H(0, 0.012, -0.040), 0.072, 0.058),
+                    capsule(tuple(J["neck"] + V(0, 0.012, -0.02)), tuple(J["chest"] + V(0, -0.012, 0.075)), 0.066, 0.085)]
+                   # trapezius: a sloped base makes the neck read shorter and weight-bearing
+                   + [capsule(tuple(J["neck"] + V(s * 0.020, 0.022, 0.030)), tuple(J["neck"] + V(s * 0.098, 0.022, -0.055)), 0.026, 0.030) for s in (-1, 1)], 0.026),
              [(capsule(H(s * 0.052, 0.020, -0.035), tuple(J["neck"] + V(s * 0.020, -0.050, -0.035)), 0.0085, 0.008), 0.010) for s in (-1, 1)]
              + [(capsule(H(0, -0.028, -0.082), tuple(J["neck"] + V(0, -0.035, -0.02)), 0.006, 0.010), 0.014)])
 
@@ -135,11 +129,9 @@ for d in ((-0.5, 0.0, -1.0), (-1.0, 0.3, -0.3), (-0.4, 0.2, 0.8), (-0.1, -0.1, -
 def head_sdf(p):
     d = face_core(p)
     d = smin(d, neck(p), 0.022)
-    for l in lids:
-        d = smin(d, l(p), 0.0028)
     groove = np.min(np.stack([polyline_distance(p, s) for s in SCARS]), axis=0)
     d = d + 0.0016 * np.exp(-(groove / 0.0022) ** 2)
-    d = d + 0.0022 * (fbm(p, 95, 3) - 0.5) * 0.9                                    # irregular, wasted skin
+    d = d + 0.0022 * (fbm(p, 95, 3) - 0.5) * 0.65                                    # irregular, wasted skin
     return d
 
 
@@ -247,8 +239,8 @@ def jacket_sdf(p):
 def jacket_extras():
     ex = []
     for s in (-1, 1):   # folded collar
-        ex.append(chain([sh("neck", s * 0.010, 0.078, -0.020), sh("neck", s * 0.072, 0.030, -0.028),
-                         sh("neck", s * 0.066, -0.055, -0.058), sh("neck", s * 0.040, -0.093, -0.115)], [0.013, 0.015, 0.014, 0.006], 0.006))
+        ex.append(chain([sh("neck", s * 0.010, 0.078, 0.014), sh("neck", s * 0.070, 0.030, 0.002),
+                         sh("neck", s * 0.062, -0.055, -0.040), sh("neck", s * 0.040, -0.093, -0.115)], [0.015, 0.017, 0.015, 0.006], 0.006))
     return union(ex, 0.004)
 
 
@@ -268,8 +260,8 @@ def shirt_sdf(p):
     return d - 0.0022 * (placket < 0)
 
 
-legs = {s: union([capsule(sh(f"hip_{s}", 0, 0, 0.005), sh(f"kn_{s}"), 0.080, 0.052),
-                  capsule(sh(f"kn_{s}"), tuple(mix(f"kn_{s}", f"an_{s}", 0.86)), 0.055, 0.046)], 0.02) for s in "LR"}
+legs = {s: union([capsule(sh(f"hip_{s}", 0, 0, 0.005), sh(f"kn_{s}"), 0.090, 0.064),
+                  capsule(sh(f"kn_{s}"), tuple(mix(f"kn_{s}", f"an_{s}", 0.88)), 0.066, 0.058)], 0.02) for s in "LR"}
 hips = ellipsoid(sh("pelvis", 0, 0.002, -0.010), (0.136, 0.096, 0.095))
 
 
@@ -280,7 +272,7 @@ def trousers_sdf(p):
     d = d + 0.0042 * (fbm(p * V(1, 1, 0.6), 21, 31, 3) - 0.5) * 2
     for s in "LR":
         d = d + folds(p, J[f"kn_{s}"], (0.25, 0.2, 1), 0.0030, 140, 0.070)
-        d = d + folds(p, mix(f"kn_{s}", f"an_{s}", 0.82), (0.35, 0, 1), 0.0032, 150, 0.060)
+        d = d + folds(p, mix(f"kn_{s}", f"an_{s}", 0.82), (0.35, 0, 1), 0.0062, 130, 0.070)
         d = d + folds(p, sh(f"hip_{s}", 0, -0.08, -0.03), (0.6 if s == "L" else -0.6, 0, 1), 0.0030, 190, 0.085)
     return d
 
@@ -346,10 +338,10 @@ def near(p, c, r):
 
 
 def paint_skin(p, head=True):
-    c = base(p, "a2907c")
+    c = base(p, "9b8270")
     c = mixc(c, rgb("7c7563"), ramp(fbm(p, 38, 41), 0.44, 0.66))                   # sallow olive patches
     c = mixc(c, rgb("96695c"), ramp(fbm(p, 70, 43), 0.55, 0.72) * 0.8)             # raw blotches
-    c = mixc(c, rgb("b5a794"), ramp(fbm(p, 150, 47), 0.55, 0.75) * 0.5)
+    c = mixc(c, rgb("ab9a86"), ramp(fbm(p, 150, 47), 0.55, 0.75) * 0.4)
     c = mixc(c, rgb("5b4a40"), ramp(noise(p, 420, 49), 0.74, 0.88) * 0.55)         # liver spots, grime pores
     veins = 1 - ramp(np.abs(fbm(p, 52, 53, 3) - 0.5), 0.0, 0.022)
     c = mixc(c, rgb("566070"), veins * ramp(fbm(p, 18, 55), 0.45, 0.62) * 0.55)
@@ -365,8 +357,12 @@ def paint_skin(p, head=True):
         lip = np.minimum(polyline_distance(p, [H(-0.025, -0.074, -0.058), H(0, -0.092, -0.051), H(0.025, -0.074, -0.056)]),
                          polyline_distance(p, [H(-0.023, -0.071, -0.062), H(0, -0.086, -0.084), H(0.023, -0.071, -0.062)]))
         c = mixc(c, rgb("684349"), 1 - ramp(lip, 0.004, 0.0075))
-        mouth = E((0.001, -0.071, -0.0665), (0.020, 0.030, 0.0165))(p)
+        mouth = E((0.0022, -0.072, -0.0655), (0.0190, 0.028, 0.0120))(p)
         c = mixc(c, rgb("1d0c0c"), 1 - ramp(mouth, -0.001, 0.002))
+        local = (p - HC) @ HR
+        scalp = ramp(local[:, 2] - 0.050 - np.clip(-local[:, 1], 0, 1) * 0.62, -0.006, 0.016) \
+            + ramp(local[:, 1], 0.030, 0.062) * ramp(local[:, 2], -0.035, -0.005)
+        c = mixc(c, rgb("4c4238"), np.clip(scalp, 0, 1) * (0.25 + 0.55 * ramp(noise(p, 700, 59), 0.40, 0.70)))
         # stubble over the jaw
         jawz = np.exp(-(np.linalg.norm((p - V(*H(0, -0.055, -0.075))) * V(0.8, 1, 1.4), axis=1) / 0.055) ** 2)
         c = mixc(c, rgb("40372f"), ramp(noise(p, 900, 61), 0.55, 0.8) * jawz * 0.85)
@@ -408,23 +404,20 @@ def paint_jacket(p):
         c = mixc(c, rgb("2a2114"), (1 - ramp(np.abs(box), 0.001, 0.0035)) * front)
         c = mixc(c, rgb("514126"), ((u < 0.045) & (w > 0.022) & (w < 0.046)).astype(np.float32) * front)
     c = mixc(c, rgb("3b2f1d"), 1 - ramp(np.abs(p[:, 2] - 1.305 - 0.25 * np.abs(p[:, 0])), 0.001, 0.004))   # yoke seam
-    c = dirt(c, p, 0.85)
+    c = dirt(c, p, 0.50)
     hem = ramp(1.04 - p[:, 2], 0, 0.08)
     c = mixc(c, rgb("2f261b"), hem * 0.6)
     return c, 0.82 - 0.2 * ramp(fbm(p, 20, 83), 0.55, 0.7), np.zeros(len(p))
 
 
 def paint_shirt(p):
-    c = base(p, "74332a")                                                          # faded red flannel
-    sx = (np.sin(p[:, 0] * 2 * math.pi / 0.038) > 0.35).astype(np.float32)
-    sz = (np.sin(p[:, 2] * 2 * math.pi / 0.038) > 0.35).astype(np.float32)
-    c = mixc(c, rgb("2e2422"), sx * 0.55)
-    c = mixc(c, rgb("2e2422"), sz * 0.55)
-    thin = (np.abs(np.sin((p[:, 0] + 0.019) * math.pi / 0.038)) < 0.09) | (np.abs(np.sin((p[:, 2] + 0.019) * math.pi / 0.038)) < 0.09)
-    c = mixc(c, rgb("a38f72"), thin.astype(np.float32) * 0.45)
-    c = dirt(c, p, 0.6)
+    c = base(p, "58646c")                                                          # washed-out chambray
+    c = mixc(c, rgb("76828a"), ramp(fbm(p * V(1.5, 1, 0.5), 30, 19), 0.50, 0.70) * 0.7)
+    c = mixc(c, rgb("414a51"), ramp(noise(p, 480, 23), 0.55, 0.85) * 0.45)
+    c = mixc(c, rgb("39424a"), 1 - ramp(np.abs(np.abs(p[:, 0] - 0.004) - 0.011), 0.001, 0.0028))   # placket stitching
+    c = dirt(c, p, 0.55)
     for z in np.arange(1.02, 1.36, 0.062):
-        c = mixc(c, rgb("c3b59a"), 1 - ramp(np.hypot(p[:, 0] - 0.004, p[:, 2] - z), 0.004, 0.006))
+        c = mixc(c, rgb("c3b59a"), 1 - ramp(np.hypot(p[:, 0] - 0.004, p[:, 2] - z), 0.0045, 0.0065))
     return c, np.full(len(p), 0.9), np.zeros(len(p))
 
 
@@ -539,14 +532,14 @@ def around(pts, pad):
 
 
 parts = {}
-parts["head"] = sculpt("head", head_sdf, HC - V(0.125, 0.150, 0.285), HC + V(0.115, 0.205, 0.135), 0.0019,
-                       lambda p: paint_skin(p, True), 11000)
+parts["head"] = sculpt("head", head_sdf, HC - V(0.125, 0.150, 0.285), HC + V(0.115, 0.205, 0.135), 0.0017,
+                       lambda p: paint_skin(p, True), 12000)
 for s in "LR":
     f, corners = hand_sdf(s)
     parts[f"hand_{s}"] = sculpt(f"hand_{s}", f, corners.min(0), corners.max(0), 0.0021, lambda p: paint_skin(p, False), 3200)
-parts["jacket"] = sculpt("jacket", jacket_full, (-0.36, -0.20, 0.79), (0.36, 0.22, 1.49), 0.0048, paint_jacket, 9000)
+parts["jacket"] = sculpt("jacket", jacket_full, (-0.36, -0.20, 0.79), (0.36, 0.22, 1.52), 0.0048, paint_jacket, 9000)
 parts["shirt"] = sculpt("shirt", shirt_sdf, (-0.23, -0.14, 0.91), (0.23, 0.19, 1.46), 0.0042, paint_shirt, 3500)
-parts["trousers"] = sculpt("trousers", trousers_sdf, (-0.24, -0.16, 0.14), (0.24, 0.16, 1.0), 0.0048, paint_trousers, 6500)
+parts["trousers"] = sculpt("trousers", trousers_sdf, (-0.26, -0.17, 0.13), (0.26, 0.17, 1.0), 0.0048, paint_trousers, 6500)
 parts["boots"] = sculpt("boots", boots_sdf, (-0.22, -0.23, -0.004), (0.25, 0.10, 0.23), 0.0034, paint_leather, 3600)
 parts["belt"] = sculpt("belt", belt_sdf, (-0.19, -0.14, 0.93), (0.17, 0.14, 1.0), 0.0028, paint_belt, 1400)
 parts["braces"] = sculpt("braces", braces_sdf, (-0.19, -0.15, 0.95), (0.19, 0.06, 1.44), 0.0028, paint_braces, 1600)
@@ -621,9 +614,58 @@ def box_teeth(name, upper):
 
 
 teeth_up, teeth_low = box_teeth("teeth_upper", True), box_teeth("teeth_lower", False)
+tongue = sphere("tongue", (0, 0, 0), 1.0, 20)
+tongue.data.transform(Matrix.Translation(Vector(H(0.002, -0.061, -0.0785))) @ Matrix.Diagonal((0.0125, 0.020, 0.0042, 1)))
+with_mat(tongue, flat("M_Townie_Tongue", "522a2a", 0.38))
+teeth_low = eow.join([teeth_low, tongue], "teeth_lower")
+
+
+def lid(name, ex, ey, ez, upper, droop):
+    """Eyelid as a shell around the eyeball, with an almond margin. Painted like the face, so it blends."""
+    centre = V(*H(ex, ey - 0.0005, ez))
+    out_sign = 1 if ex > 0 else -1
+    n_az, n_el = 28, 10
+    verts = []
+    for j in range(n_el + 1):
+        k = j / n_el
+        for i in range(n_az + 1):
+            az = math.radians(-84 + 168 * i / n_az)
+            open_ = max(0.0, 1 - (math.degrees(az) / 58) ** 2)
+            cant = -4 + 3.0 * out_sign * math.degrees(az) / 58
+            if upper:
+                edge = cant + (13 - droop) * open_ ** 0.7
+                el = math.radians(edge + (68 - edge) * max(0.0, (k - 0.12) / 0.88))
+            else:
+                edge = cant - 23 * open_ ** 0.8
+                el = math.radians(edge + (-62 - edge) * max(0.0, (k - 0.12) / 0.88))
+            fold = 0.0009 * math.sin(math.pi * min(1, k * 2.1)) if upper else 0.0005 * math.sin(math.pi * min(1, k * 2))
+            r = 0.0114 if k == 0 else 0.0112 + (0.0017 if upper else 0.0013) + fold - 0.0022 * max(0.0, (k - 0.7) / 0.3)
+            d = V(math.sin(az) * math.cos(el), -math.cos(az) * math.cos(el), math.sin(el))
+            verts.append(centre + HR @ (d * r))
+    verts = np.stack(verts)
+    faces = []
+    for j in range(n_el):
+        for i in range(n_az):
+            a = j * (n_az + 1) + i
+            q = (a, a + 1, a + n_az + 2, a + n_az + 1)
+            faces.append(q if upper else q[::-1])
+    col, rough, metal = paint_skin(verts, True)
+    margin = np.zeros(len(verts)); margin[:n_az + 1] = 1.0; margin[n_az + 1:2 * (n_az + 1)] = 0.45
+    col = mixc(col, rgb("2f1b1c"), margin)
+    lids_shade = np.zeros(len(verts)) + (0.16 if upper else 0.08)
+    col = mixc(col, rgb("5a3a3c"), lids_shade)
+    low = make_mesh(name, verts, np.array(faces))
+    high = make_mesh(name + "_high", verts, np.array(faces), col, rough, metal)
+    parts[name] = (low, high)
+
+
+for s_, idx in (("R", 0), ("L", 1)):
+    ex, ey, ez = EYES[idx]
+    lid(f"lidU_{s_}", ex, ey, ez, True, 2.5 if s_ == "R" else 0.0)
+    lid(f"lidD_{s_}", ex, ey, ez, False, 0.0)
 
 # thinning, lank hair: tapered ribbons seeded on the skull, falling under gravity
-hair_mats = [flat("M_Townie_Hair", "3b332a", 0.55), flat("M_Townie_HairGrey", "7b7266", 0.5)]
+hair_mats = [flat("M_Townie_Hair", "3f352c", 0.6), flat("M_Townie_HairGrey", "7a7167", 0.55)]
 
 
 def skull_point(theta, phi, inflate=1.02):
@@ -631,45 +673,53 @@ def skull_point(theta, phi, inflate=1.02):
     return V(0, 0.008, 0.022) + l
 
 
-hair = [[[], []], [[], []]]
-count = 0
-while count < (900 if QUICK else 1700):
+def sdf_grad(p, e=0.0012):
+    g = np.stack([head_sdf(p + V(*o)) - head_sdf(p - V(*o)) for o in ((e, 0, 0), (0, e, 0), (0, 0, e))], 1)
+    return g / np.maximum(np.linalg.norm(g, axis=1, keepdims=True), 1e-9)
+
+
+seeds, lengths = [], []
+target_n = 1100 if QUICK else 1900
+while len(seeds) < target_n:
     theta = float(rng.uniform(-math.pi, math.pi))        # 0 = back of head
     phi = math.acos(float(rng.uniform(-0.45, 1.0)))
-    start = skull_point(theta, phi, 1.0)
+    start = skull_point(theta, phi, 1.02)
     frontness = -start[1]
-    if start[2] < -0.012 + max(0, frontness) * 1.3 or (frontness > 0.045 and start[2] < 0.072):
+    if start[2] < -0.012 + max(0, frontness) * 1.3 or (frontness > 0.040 and start[2] < 0.078) or (frontness > 0.010 and start[2] > 0.045):
         continue                                          # face / receding hairline
-    if start[2] > 0.085 and float(rng.random()) < 0.6:
+    if start[2] > 0.080 and float(rng.random()) < 0.80:
         continue                                          # thin crown
     if abs(abs(theta) - math.pi / 2) < 0.35 and start[2] < 0.022:
         continue                                          # around ears
-    count += 1
-    pts = [start]
-    normal = (start - V(0, 0.008, 0.022)) / V(0.073, 0.092, 0.083) ** 2
-    normal /= np.linalg.norm(normal)
-    d = normal * 0.10 + V(0, 0.35, -0.6) + V(*rng.normal(0, 0.18, 3))
-    length = float(rng.uniform(0.022, 0.062))
-    for k in range(4):
-        d = d / np.linalg.norm(d)
-        q = pts[-1] + d * (length / 4)
-        rel = (q - V(0, 0.008, 0.022)) / V(0.0745, 0.0935, 0.0845)
-        n = np.linalg.norm(rel)
-        if n < 1.02:
-            q = V(0, 0.008, 0.022) + (q - V(0, 0.008, 0.022)) * (1.02 / n)
-        pts.append(q)
-        d = d * 0.6 + V(0, 0.05, -0.75)
-    w = float(rng.uniform(0.00045, 0.0009))
-    grp = int(rng.random() < 0.3)
-    verts, faces = hair[grp]
+    seeds.append(start)
+    lank = start[1] > 0.0 and start[2] < 0.075          # longer, hanging hair at sides and back
+    lengths.append(float(rng.uniform(0.045, 0.090) if lank else rng.uniform(0.016, 0.040)))
+SEG = 4
+pos = np.array([H(*q) for q in seeds], np.float32)
+step = np.array(lengths, np.float32)[:, None] / SEG
+flow = np.array([HR @ V(0.0, 0.35, -0.85) for _ in seeds], np.float32) + rng.normal(0, 0.12, (len(seeds), 3)).astype(np.float32)
+pts_all, nrm_all = [], []
+for k in range(SEG + 1):
+    n = sdf_grad(pos)
+    pos = pos - n * (head_sdf(pos)[:, None] - (0.0007 + 0.0016 * k / SEG))
+    pts_all.append(pos.copy())
+    nrm_all.append(n)
+    t = flow - n * np.sum(flow * n, 1, keepdims=True)
+    t /= np.maximum(np.linalg.norm(t, axis=1, keepdims=True), 1e-9)
+    pos = pos + t * step
+pts_all, nrm_all = np.stack(pts_all, 1), np.stack(nrm_all, 1)
+hair = [[[], []], [[], []]]
+for h in range(len(seeds)):
+    w = float(rng.uniform(0.00030, 0.00058))
+    verts, faces = hair[int(rng.random() < 0.3)]
     base_i = len(verts)
-    for k, q in enumerate(pts):
-        tan = pts[min(k + 1, 4)] - pts[max(k - 1, 0)]
-        side = np.cross(tan, q - V(0, 0.008, 0.022))
+    for k in range(SEG + 1):
+        tan = pts_all[h, min(k + 1, SEG)] - pts_all[h, max(k - 1, 0)]
+        side = np.cross(tan, nrm_all[h, k])
         side /= max(np.linalg.norm(side), 1e-9)
-        half = w * (1 - k / 4.6)
-        verts += [H(*(q - side * half)), H(*(q + side * half))]
-    for k in range(4):
+        half = w * (1 - k / (SEG + 0.7))
+        verts += [tuple((pts_all[h, k] - side * half).tolist()), tuple((pts_all[h, k] + side * half).tolist())]
+    for k in range(SEG):
         a = base_i + 2 * k
         faces.append((a, a + 1, a + 3, a + 2))
 hair_obs = []
@@ -787,7 +837,8 @@ def bake_group(names, prefix, size):
             eow.select_only([low])
             high.select_set(True)
             bpy.ops.object.bake(type="NORMAL" if kind == "Normal" else "EMIT", use_selected_to_active=True,
-                                cage_extrusion=0.004, max_ray_distance=0.012, margin=8, use_clear=(i == 0))
+                                cage_extrusion=0.009 if prefix == "Townie_Cloth" else 0.004,
+                                max_ray_distance=0.024 if prefix == "Townie_Cloth" else 0.012, margin=8, use_clear=(i == 0))
     for n in parts:
         parts[n][1].hide_render = True
     node.image = ao
@@ -837,7 +888,7 @@ def bake_group(names, prefix, size):
         l.data.materials.append(m)
 
 
-bake_group(["head", "hand_L", "hand_R"], "Townie_Skin", 2048)
+bake_group(["head", "hand_L", "hand_R", "lidU_R", "lidD_R", "lidU_L", "lidD_L"], "Townie_Skin", 2048)
 bake_group(["jacket", "shirt", "trousers", "boots", "belt", "braces"], "Townie_Cloth", 2048)
 for low, high in parts.values():
     bpy.data.objects.remove(high)
@@ -855,6 +906,11 @@ for s in "LR":
               (f"Forearm.{s}", f"UpperArm.{s}", f"el_{s}", f"wr_{s}"), (f"Hand.{s}", f"Forearm.{s}", f"wr_{s}", f"tip_{s}"),
               (f"Thigh.{s}", "Pelvis", f"hip_{s}", f"kn_{s}"), (f"Shin.{s}", f"Thigh.{s}", f"kn_{s}", f"an_{s}"),
               (f"Foot.{s}", f"Shin.{s}", f"an_{s}", f"toe_{s}")]
+for s_, idx in (("R", 0), ("L", 1)):
+    ex, ey, ez = EYES[idx]
+    c_ = H(ex, ey - 0.0005, ez)
+    BONES += [(f"Eye.{s_}", "Head", c_, tuple(V(*c_) + HR @ V(0, -0.016, 0))),
+              (f"Lid.{s_}", "Head", c_, tuple(V(*c_) + HR @ V(0, -0.014, 0.008)))]
 ends = {}
 for name, parent, a, b in BONES:
     eb = arm_data.edit_bones.new(name)
@@ -902,6 +958,20 @@ def rigid(ob, bone):
     skin(ob, {bone: np.ones(len(ob.data.vertices), np.float32)})
 
 
+def smooth_weights(ob, W, iters=10):
+    """Laplacian smoothing over mesh edges: removes creases at armpit and shoulder."""
+    e = np.empty(len(ob.data.edges) * 2, np.int32)
+    ob.data.edges.foreach_get("vertices", e)
+    e = e.reshape(-1, 2)
+    a = np.concatenate([e[:, 0], e[:, 1]])
+    b = np.concatenate([e[:, 1], e[:, 0]])
+    deg = np.maximum(np.bincount(a, minlength=len(W)), 1)[:, None]
+    for _ in range(iters):
+        acc = np.stack([np.bincount(a, weights=W[b, j], minlength=len(W)) for j in range(W.shape[1])], 1)
+        W = 0.45 * W + 0.55 * acc / deg
+    return W
+
+
 def upper_body(ob):
     p = verts_of(ob)
     tz_ = torso(p)
@@ -923,7 +993,8 @@ def upper_body(ob):
     rest = np.clip(1 - total_arm, 0, 1)
     for b, w in tw.items():
         out[b] += rest * w / tnorm
-    skin(ob, out)
+    W = smooth_weights(ob, np.stack([out[b] for b in bones], 1))
+    skin(ob, {b: W[:, i].astype(np.float32) for i, b in enumerate(bones)})
 
 
 def lower_body(ob, cloth=True):
@@ -968,14 +1039,22 @@ for s, mask in (("L", p[:, 0] > J["pelvis"][0]), ("R", p[:, 0] <= J["pelvis"][0]
     w[f"Shin.{s}"] = mask * up
 skin(boots, w)
 
-eyes_ob = eow.join(eyes, "eyes")
+# eyes list is [sclera, iris, pupil] for EYES[0] (his right) then EYES[1] (his left)
+eye_obs = [eow.join(eyes[:3], "eye_R"), eow.join(eyes[3:], "eye_L")]
 hair_ob = eow.join(hair_obs, "hair")
-for ob, b in ((eyes_ob, "Head"), (hair_ob, "Head"), (teeth_up, "Head"), (teeth_low, "Jaw"), (tag_ob, "Chest")):
+for ob, b in ((eye_obs[0], "Eye.R"), (eye_obs[1], "Eye.L")):
+    eow.select_only([ob])
+    bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
+    rigid(ob, b)
+for s_ in "LR":
+    rigid(parts[f"lidU_{s_}"][0], f"Lid.{s_}")
+    rigid(parts[f"lidD_{s_}"][0], "Head")
+for ob, b in ((hair_ob, "Head"), (teeth_up, "Head"), (teeth_low, "Jaw"), (tag_ob, "Chest")):
     eow.select_only([ob])
     bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
     rigid(ob, b)
 
-meshes = [parts[n][0] for n in parts] + [eyes_ob, hair_ob, teeth_up, teeth_low, tag_ob]
+meshes = [parts[n][0] for n in parts] + eye_obs + [hair_ob, teeth_up, teeth_low, tag_ob]
 sys.path.insert(0, HERE)
 import townie_clips
 clips = townie_clips.author(rig, meshes)
@@ -1012,4 +1091,4 @@ if os.environ.get("EOW_NORENDER") != "1":
     }
     for name, v in views.items():
         if not wanted or name in wanted.split(","):
-            eow.shot(cam, os.path.join(out, name + ".png"), samples=40, **v)
+            eow.shot(cam, os.path.join(out, "blender_" + name + ".png"), samples=40, **v)

@@ -1,0 +1,38 @@
+{
+  "Townie_Attack": {
+    "ground_speed_mps": 0,
+    "planted_samples": 9,
+    "mean_slide_mps": 0.141,
+    "max_slide_mps": 0.368
+  },
+  "Townie_Detect": {
+    "ground_speed_mps": 0,
+    "planted_samples": 36,
+    "mean_slide_mps": 0,
+    "max_slide_mps": 0
+  },
+  "Townie_Hurt": {
+    "ground_speed_mps": 0,
+    "planted_samples": 2,
+    "mean_slide_mps": 0.158,
+    "max_slide_mps": 0.204
+  },
+  "Townie_Idle": {
+    "ground_speed_mps": 0,
+    "planted_samples": 240,
+    "mean_slide_mps": 0.014,
+    "max_slide_mps": 0.03
+  },
+  "Townie_Investigate": {
+    "ground_speed_mps": 0,
+    "planted_samples": 116,
+    "mean_slide_mps": 0.061,
+    "max_slide_mps": 0.115
+  },
+  "Townie_Shamble": {
+    "ground_speed_mps": 1,
+    "planted_samples": 16,
+    "mean_slide_mps": 0.919,
+    "max_slide_mps": 2.552
+  }
+}

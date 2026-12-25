@@ -1,11 +1,12 @@
-"""Huerfano .45 - original fictional .45 ACP semi-automatic (A0 prototype P1).
+"""Huerfano .45 - original fictional .45 ACP semi-automatic (A0.1 revision P2).
 
 Run:  python build_huerfano45.py            (with the `bpy` module)
   or: blender -b --factory-startup -P build_huerfano45.py
 Env:  EOW_QUICK=1 for fast low-res iteration, EOW_NORENDER=1 to skip renders.
 
 Design frame used below: f = forward, u = up, w = gun's right, all in millimetres.
-The origin matches the game's current viewmodel: bore axis at u = +27.
+The root origin matches the game's viewmodel: bore axis at u = +27, and the trigger/grip land where the
+game's own model has them. A0 put the origin 45 mm too far forward; SHIFT corrects that without reshaping.
 """
 import math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -13,6 +14,8 @@ sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "tools", "blender"
 import bpy, bmesh
 from mathutils import Vector
 import eow
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "tools", "brand"))
+import walsen
 
 ASSET = os.path.dirname(HERE)
 eow.reset()
@@ -29,11 +32,16 @@ polymer = S("polymer", srgb("3d3229"), 0.72, 0.0, grime=srgb("4a3a2a"), grime_am
             bump=0.00045, bump_scale=750, bevel=0.0008)
 brass = S("brass", srgb("a8834a"), 0.3, 1.0, grime=srgb("3c2a14"), grime_amount=0.55, variation=0.18)
 oxide = S("oxide", srgb("8a3b1f"), 0.55, 0.2, wear=srgb("9a958c"), wear_amount=0.8, variation=0.2)
+walnut = S("walnut", srgb("4a2a17"), 0.48, 0.0, grime=srgb("1c100a"), grime_amount=0.5, variation=0.35,
+           noise_scale=160, bump=0.00006, bump_scale=900, bevel=0.0003)
 black = S("bore", srgb("050505"), 0.8, 0.0, bevel=0)
 
 
+SHIFT = 45.0    # mm: design frame -> root frame (see module docstring)
+
+
 def P(f, u, w=0.0):
-    return Vector((-w / 1000, -f / 1000, u / 1000))
+    return Vector((-w / 1000, -(f + SHIFT) / 1000, u / 1000))
 
 
 def finish(ob, bevel=0.6, segments=2, angle=32):
@@ -123,6 +131,7 @@ def screw(parts, name, f, u, side, face, r=3.0):
 
 
 body, slide, mag, trig, ham, barrel = [], [], [], [], [], []
+slide_marks, body_marks = [], []     # crisp untextured stamps, kept out of the bake
 
 # ---- slide: short heavy breech block, the only large reciprocating mass
 s = octa("slide", [(-101, 13.0, 16, 43, 4), (-96, 15.5, 13, 46, 6), (-2, 15.5, 13, 46, 6), (5, 14.0, 14.5, 44.5, 6)], gunmetal, 0.7)
@@ -139,30 +148,53 @@ slide.append(box("extractor", -52, -38, 31, 34.5, 14.6, 16.6, steel, 0.4))
 slide.append(prism("rs_base", [(-95, 45), (-76, 45), (-79, 48.5), (-93, 48.5)], 22, graphite))
 for sd in (-1, 1):
     slide.append(prism(f"rs_ear{sd}", [(-93, 48), (-82, 48), (-86, 55), (-93, 55)], 5.5, graphite, w=sd * 6.5, bevel=0.6))
-# stamped data plate + lettering on the left flat
-slide.append(box("plate", -50, -4, 23, 34.5, -15.4, -14.2, brass, 0.35))
-for i, (txt, size, f, u) in enumerate((("HUERFANO .45", 5.6, -47.5, 27.9), ("WALSEN ARMS CO.  No 0117", 2.9, -47.5, 24.3))):
-    cu = bpy.data.curves.new(f"txt{i}", "FONT")
-    cu.body = txt
-    cu.size = size / 1000
-    cu.extrude = 0.00022
-    cu.resolution_u = 3
-    t = eow.link(bpy.data.objects.new(f"txt{i}", cu))
-    width = max(t.dimensions.x, 1e-6)
-    bpy.context.view_layer.update()
-    width = t.dimensions.x
-    t.scale.x = min(1.0, 0.042 / width)
-    # reads left-to-right from the gun's left side: local x -> Blender +Y (rearward)
-    t.rotation_euler = (math.radians(90), 0, math.radians(90))
-    t.location = P(-6.5, u, -15.45)
-    bpy.context.view_layer.update()
-    eow.select_only([t])
-    bpy.ops.object.convert(target="MESH")
-    t = bpy.context.object
-    bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
-    t.data.materials.clear()
-    t.data.materials.append(black)
-    slide.append(t)
+# ---- Walsen Arms stamps: geometry from tools/brand/walsen.py
+def enamel(name, hexcol, rough, metal):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = srgb(hexcol)
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Metallic"].default_value = metal
+    return m
+
+
+ink = enamel("M_Huerfano45_StampInk", "0d0a07", 0.6, 0.0)
+paint_fill = enamel("M_Huerfano45_StampFill", "b9b3a4", 0.5, 0.3)
+
+
+def flat_poly(name, pts, side, face, mat, depth=0.35):
+    """Polygon [(f,u)] standing `depth` mm proud of the plane w = side*face."""
+    loops = [[P(f, u, side * (face + d)) for f, u in pts] for d in (-0.25, depth)]
+    ob = rings(name, loops, mat)
+    bm = bmesh.new(); bm.from_mesh(ob.data); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(ob.data); bm.free()
+    return ob
+
+
+def stamp_mark(parts, name, f, u, r, side, face, mat=None):
+    mat = mat or ink
+    # side = -1 is the gun's left: there, "reading right" runs toward the rear (-f)
+    for i, poly in enumerate(walsen.mark_polygons()):
+        parts.append(flat_poly(f"{name}{i}", [(f + side * x * r, u + y * r) for x, y in poly], side, face, mat))
+
+
+def stamp_text(parts, name, text, f, u, cap, side, face, mat=None, max_w=None, weight=0.17):
+    """(f,u) is the baseline start as read by the viewer."""
+    mat = mat or ink
+    lines, w = walsen.text_lines(text)
+    k = cap / 6
+    kx = min(k, max_w / w) if max_w else k
+    lines = [[(x * kx / k, y) for x, y in l] for l in lines]
+    for i, q in enumerate(walsen.stroke_quads(lines, 6 * weight)):
+        parts.append(flat_poly(f"{name}{i}", [(f + side * x * k, u + y * k) for x, y in q], side, face, mat))
+
+
+slide.append(box("plate", -54, -3, 22.2, 35.2, -15.4, -14.2, brass, 0.35))
+stamp_mark(slide_marks, "plate_mark", -10.0, 28.7, 4.9, -1, 15.4)
+stamp_text(slide_marks, "plate_model", "HUERFANO .45", -17.0, 28.6, 4.4, -1, 15.4, max_w=34)
+stamp_text(slide_marks, "plate_maker", "WALSEN ARMS CO.", -17.0, 23.9, 2.5, -1, 15.4, max_w=34, weight=0.15)
+stamp_text(body_marks, "serial", "H45-0042", -47, -6.4, 3.8, -1, 12.6, mat=paint_fill, max_w=28, weight=0.15)
+stamp_text(slide_marks, "cal", "CAL .45 AUTO", -66, 16.8, 3.2, 1, 15.5, mat=paint_fill, max_w=34, weight=0.14)
 
 # ---- fixed front: locking collar, rotating barrel, vented shroud, recoil tube
 body.append(cyl("lock_collar", 5.6, 19, 14.2, graphite, bevel=1.2))
@@ -173,6 +205,8 @@ br = cyl("barrel", 5, 134, 8.2, steel)
 cut(br, [cyl("borecut", 90, 150, 5.73, black, bevel=0)])
 barrel.append(br)
 barrel.append(cyl("bore_floor", 89, 90.4, 5.9, black, bevel=0))
+for k in range(7):   # cut thread behind the shroud
+    barrel.append(cyl(f"thread{k}", 31.4 + k * 0.65, 31.75 + k * 0.65, 8.7, steel, bevel=0.1))
 for f in (24, 29):
     barrel.append(cyl(f"barrel_band{f}", f, f + 2.4, 9.3, steel))
 
@@ -238,28 +272,118 @@ body.append(pin("takedown_hub", 16, 10, 3.4, -11, -15, steel))
 for sd in (-1, 1):
     body.append(pin(f"safety_hub{sd}", -72, 5, 4.2, sd * 12, sd * 14.6, gunmetal))
     body.append(prism(f"safety{sd}", [(-72, 2.4), (-57, 4.4), (-57, 8.2), (-72, 8.6)], 2.6, oxide, w=sd * 14.6, bevel=0.8))
-# trigger guard: squared, forward-raked loop
-guard = prism("guard", [(-48, -6), (20, -6), (23, -10), (17, -33), (10, -38), (-36, -38), (-46, -31), (-52, -10)], 10, graphite, bevel=1.6)
-cut(guard, [prism("guard_void", [(-46, -5), (16.5, -5), (12.5, -31), (8, -33.5), (-35, -33.5), (-42, -28), (-47, -12)], 30, graphite, bevel=2.0)])
+# trigger guard: forward-raked loop with rounded corners
+guard = prism("guard", [(-48, -6), (20, -6), (23.5, -11), (21.5, -20), (18, -31), (14, -36.5), (8, -38.5), (-34, -38.5),
+                        (-41, -36), (-47, -31), (-51, -20), (-52, -10)], 10, graphite, bevel=2.2)
+cut(guard, [prism("guard_void", [(-46, -5), (16.5, -5), (15, -18), (12, -29), (8, -33), (3, -34), (-33, -34), (-40, -31), (-44, -24),
+                                 (-47, -12)], 30, graphite, bevel=2.0)])
 body.append(guard)
 
-# ---- grip: raked, waisted, with a tail; stippled side panels
-grip = prism("grip_core", [(-47, -7), (-99, -10), (-103, -20), (-108, -45), (-119, -78), (-129, -103),
-                           (-127, -108), (-84, -108), (-80, -101), (-72, -75), (-65, -52), (-57, -30), (-52, -12)], 24, graphite, bevel=4.0)
+# ---- grip: one continuous lofted form (palm swell, beavertail, finger relief), walnut scales, diamond checkering
+def interp(u, table):
+    if u >= table[0][0]:
+        return table[0][1]
+    for (u0, a), (u1, b) in zip(table, table[1:]):
+        if u >= u1:
+            t = (u0 - u) / (u0 - u1)
+            return a + (b - a) * t
+    return table[-1][1]
+
+
+FRONT = [(-6, -46), (-14, -52), (-22, -55.5), (-30, -56), (-40, -59.5), (-52, -64.5), (-64, -67.5), (-75, -72), (-88, -75.5),
+         (-101, -80.5), (-108, -84)]
+BACK = [(-4, -106), (-10, -108.5), (-16, -103), (-24, -103), (-34, -106), (-45, -110.5), (-60, -116), (-78, -120.5),
+        (-92, -125), (-103, -129.5), (-108, -128)]
+HALF = [(-4, 10.5), (-16, 11.6), (-34, 13.6), (-55, 15.2), (-75, 14.4), (-92, 13.4), (-108, 14.0)]
+
+
+def surf(u, th, off=0.0):
+    """Point on the grip surface. th = 0 front strap, pi/2 gun's right, pi back strap."""
+    front, back, hw = interp(u, FRONT), interp(u, BACK), interp(u, HALF)
+    mid, half = (front + back) / 2, (front - back) / 2
+    c, sn = math.cos(th), math.sin(th)
+    f = math.copysign(abs(c) ** (2 / 2.8), c) * (half + off)
+    w = math.copysign(abs(sn) ** (2 / 2.4), sn) * (hw + off)
+    return mid + f, u, w
+
+
+levels = [-4 - i * 104 / 40 for i in range(41)]
+grip = rings("grip_core", [[P(*surf(u, 2 * math.pi * i / 48)) for i in range(48)] for u in levels], graphite)
+finish(grip, 1.2)
 cut(grip, [prism("magwell", [(-61, -14), (-90, -14), (-116, -115), (-88, -115)], 17.4, black, bevel=0)])
 body.append(grip)
-body.append(prism("backstrap", [(-99.5, -12), (-105, -21), (-110, -45), (-121, -78), (-130.5, -102), (-126, -103), (-116, -77), (-105, -45), (-96, -14)], 20, polymer, bevel=2.5))
+
+
+def scale_patch(name, th0, th1, u0, u1, nu, nt, height, mat):
+    """Closed curved slab following the grip; `height(a,b,u,f)` is the outer offset in mm."""
+    grid_o, grid_i = [], []
+    for j in range(nu + 1):
+        a = j / nu
+        ro, ri = [], []
+        for i in range(nt + 1):
+            b = i / nt
+            # outline narrows toward top and bottom so the scale reads as inlet, not glued on
+            pinch = 1 - 0.16 * (abs(a - 0.5) * 2) ** 6
+            th = (th0 + th1) / 2 + (b - 0.5) * (th1 - th0) * pinch
+            u = u0 + (u1 - u0) * a
+            h = height(a, b, u, surf(u, th)[0])
+            ro.append(P(*surf(u, th, h)))
+            ri.append(P(*surf(u, th, -0.6)))
+        grid_o.append(ro)
+        grid_i.append(ri)
+    verts = [v for row in grid_o for v in row] + [v for row in grid_i for v in row]
+    n, base = nt + 1, (nu + 1) * (nt + 1)
+    faces = []
+    for j in range(nu):
+        for i in range(nt):
+            q = [j * n + i, j * n + i + 1, (j + 1) * n + i + 1, (j + 1) * n + i]
+            faces.append(q)
+    edge = [i for i in range(n)] + [j * n + nt for j in range(1, nu + 1)] + [nu * n + i for i in range(nt - 1, -1, -1)] \
+        + [j * n for j in range(nu - 1, 0, -1)]
+    for k in range(len(edge)):
+        a_, b_ = edge[k], edge[(k + 1) % len(edge)]
+        faces.append([b_, a_, a_ + base, b_ + base])
+    ob = eow.mesh_object(name, verts, faces, mat)
+    bm = bmesh.new(); bm.from_mesh(ob.data); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(ob.data); bm.free()
+    for p in ob.data.polygons:
+        p.use_smooth = True
+    ob.data.set_sharp_from_angle(angle=math.radians(38))
+    return ob
+
+
+def checkering(a, b, u, f):
+    edge = min(a, 1 - a) * 90, min(b, 1 - b) * 30
+    base = 0.4 + 1.2 * min(1.0, min(edge) / 2.2)                 # rounded border
+    if 0.30 < a < 0.93 and 0.14 < b < 0.86 and abs(a - 0.36) > 0.0:
+        tri = lambda x: abs((x % 1.0) - 0.5) * 2
+        base += 0.75 * min(tri((u + 0.62 * f) / 4.6), tri((u - 0.62 * f) / 4.6)) - 0.2
+    return base
+
+
+def backstrap_ridges(a, b, u, f):
+    return 0.5 + 0.55 * min(1.0, min(a, 1 - a) * 14) + 0.45 * max(0.0, math.sin(u * 2 * math.pi / 3.6)) - 0.2 * (min(b, 1 - b) < 0.08)
+
+
+rad = math.radians
+body.append(scale_patch("backstrap", rad(152), rad(208), -32, -103, 90, 8, backstrap_ridges, polymer))
+body.append(scale_patch("frontstrap", rad(-24), rad(24), -44, -100, 72, 8, backstrap_ridges, graphite))
 for sd in (-1, 1):
-    pts = [(-58, -16), (-94, -17), (-101, -40), (-112, -74), (-121, -99), (-88, -101), (-78, -76), (-69, -48), (-61, -26)]
-    panel = prism(f"panel{sd}", pts, 6.5, polymer, w=sd * 13.0, bevel=2.8)
-    # horizontal traction grooves in the lower half
-    cut(panel, [box(f"g{sd}{k}", -130, -60, -66 - k * 7, -63.6 - k * 7, sd * 14.6, sd * 22, polymer) for k in range(4)])
-    body.append(panel)
-    screw(body, f"gripscrew_a{sd}", -77, -27, sd, 16.0, 3.4)
-    screw(body, f"gripscrew_b{sd}", -102, -91.5, sd, 16.0, 3.4)
-    body.append(pin(f"medallion{sd}", -86, -45, 7.0, sd * 15.4, sd * 16.8, brass, seg=6, bevel=0.6))
-    body.append(pin(f"medallion_in{sd}", -86, -45, 4.2, sd * 16.4, sd * 17.2, oxide, seg=6, bevel=0.4))
-body.append(pin("lanyard_boss", -125, -108, 4.0, -5, 5, steel))
+    centre = rad(90) * sd
+    body.append(scale_patch(f"panel{sd}", centre - rad(54), centre + rad(54), -14, -101, 96, 30, checkering, walnut))
+
+# medallions: Walsen mark on the left; the owner's mine tally (117) let into the right
+def face_at(f, u):
+    best = min((surf(u, math.pi / 2 - t / 60) for t in range(-70, 71)), key=lambda q: abs(q[0] - f))
+    return best[2]
+
+
+w_med = face_at(-86, -30) + 1.5
+for sd in (-1, 1):
+    body.append(pin(f"medallion{sd}", -86, -30, 6.6, sd * (w_med - 2.0), sd * (w_med + 0.6), brass, seg=28, bevel=0.5))
+    screw(body, f"gripscrew_b{sd}", -103, -93, sd, face_at(-103, -93) + 1.1, 3.2)
+stamp_mark(body_marks, "med_mark", -86, -30, 5.2, -1, w_med + 0.6)
+stamp_text(body_marks, "med_tally", "117", -89.9, -32.4, 4.6, 1, w_med + 0.6, max_w=8, weight=0.15)
+body.append(pin("lanyard_boss", -125, -109, 4.0, -5, 5, steel))
 
 # ---- magazine (separate node; 7 rounds)
 mag.append(prism("mag_body", [(-64, -16), (-89, -16), (-114, -104), (-89, -104)], 15.5, steel, bevel=1.2))
@@ -267,7 +391,7 @@ mag.append(prism("mag_base", [(-83.5, -108.2), (-128, -108.2), (-131, -117), (-1
 mag.append(prism("mag_floor", [(-92, -118.6), (-122, -118.6), (-121, -121), (-93, -121)], 18, oxide, bevel=0.6))
 
 # ---- trigger + hammer (separate nodes)
-trig.append(prism("trigger", [(-24, -5), (-15, -5), (-17, -13), (-16, -21), (-11, -28), (-14.5, -30), (-21, -24), (-24.5, -15)], 6.5, steel, bevel=1.0))
+trig.append(prism("trigger", [(-33, -5), (-24, -5), (-26, -13), (-25, -21), (-20, -28), (-23.5, -30), (-30, -24), (-33.5, -15)], 6.5, steel, bevel=1.0))
 h = prism("hammer", [(-101, 17), (-99, 27), (-103, 35), (-112, 40), (-118, 37), (-118, 30), (-111, 25), (-108, 16)], 7, gunmetal, bevel=1.0)
 cut(h, [pin("ham_hole", -110.5, 32.5, 3.6, -10, 10, black)])
 ham.append(h)
@@ -276,7 +400,7 @@ ham.append(pin("ham_pin", -104, 16, 3.2, -13.2, 13.2, steel))
 # ------------------------------------------------------------ assemble, UV, bake
 root = eow.empty("Huerfano45", size=0.05)
 groups = {"body": body, "slide": slide, "barrel": barrel, "magazine": mag, "trigger": trig, "hammer": ham}
-pivots = {"body": (0, 0), "slide": (-48, 27), "barrel": (5, 27), "magazine": (-90, -60), "trigger": (-20, -5), "hammer": (-104, 16)}
+pivots = {"body": (0, 0), "slide": (-48, 27), "barrel": (5, 27), "magazine": (-90, -60), "trigger": (-29, -5), "hammer": (-104, 16)}
 obs = {k: eow.join(v, k) for k, v in groups.items()}
 for o in obs.values():
     eow.select_only([o])
@@ -287,6 +411,15 @@ for o in obs.values():
 eow.unwrap(list(obs.values()), margin=0.0025)
 eow.bake(list(obs.values()), "Huerfano45", 2048, os.path.join(ASSET, "textures"), "M_Huerfano45")
 
+for k, marks in (("slide", slide_marks), ("body", body_marks)):
+    m_ob = eow.join(marks, f"marks_{k}")
+    eow.select_only([m_ob])
+    bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
+    tm = m_ob.modifiers.new("tri", "TRIANGULATE")
+    eow.apply_modifiers(m_ob)
+    bm = bmesh.new(); bm.from_mesh(m_ob.data); uv = bm.loops.layers.uv.new("UVMap"); bm.to_mesh(m_ob.data); bm.free()
+    obs[f"marks_{k}"] = m_ob
+    pivots[f"marks_{k}"] = pivots[k]
 for k, o in obs.items():
     bpy.context.scene.cursor.location = P(*pivots[k])
     eow.select_only([o])
@@ -311,10 +444,20 @@ socket("socket_grip_l", -70, -55, -14)
 socket("socket_magwell", -101, -110)
 socket("socket_sight_rear", -90, 53.8)
 socket("socket_sight_front", 124, 53.8)
+socket("socket_trigger", -29, -18)
+socket("socket_slide_grab_l", -84, 30, -15.5, parent=obs["slide"])
+socket("socket_slide_grab_r", -84, 30, 15.5, parent=obs["slide"])
+socket("socket_mag_grab", -106, -121, parent=obs["magazine"])
 
 eow.export_glb(os.path.join(ASSET, "export", "huerfano45.glb"))
 eow.save_blend(os.path.join(ASSET, "source", "huerfano45.blend"))
 
+for k in ("slide", "body"):   # stamps ride with their part
+    child, par = obs[f"marks_{k}"], obs[k]
+    bpy.context.view_layer.update()
+    child.parent = par
+    child.matrix_parent_inverse.identity()
+    child.location = (0, 0, 0)
 st = eow.stats(list(obs.values()))
 dims = [o.matrix_world @ Vector(c) for o in obs.values() for c in o.bound_box]
 st["dimensions_m"] = {a: round(max(v[i] for v in dims) - min(v[i] for v in dims), 4) for i, a in enumerate(("width", "length", "height"))}
@@ -322,7 +465,7 @@ eow.write_json(os.path.join(ASSET, "stats.json"), st)
 print("STATS", st)
 
 if os.environ.get("EOW_NORENDER") != "1":
-    center = (0, -0.004, -0.032)
+    center = (0, -0.049, -0.028)
     cam = eow.studio(0.16, center)
     out = os.path.join(ASSET, "previews")
     wanted = os.environ.get("EOW_VIEWS")
@@ -336,4 +479,4 @@ if os.environ.get("EOW_NORENDER") != "1":
     }
     for name, v in views.items():
         if not wanted or name in wanted.split(","):
-            eow.shot(cam, os.path.join(out, name + ".png"), center=center, **v)
+            eow.shot(cam, os.path.join(out, "blender_" + name + ".png"), center=center, **v)

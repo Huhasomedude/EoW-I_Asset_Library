@@ -1,0 +1,137 @@
+{
+  "game_rest": {
+    "x": 0.2,
+    "y": -0.17,
+    "z": 0.34,
+    "yaw": -0.07,
+    "pitch": 0,
+    "roll": 0.035
+  },
+  "proposed_rest": {
+    "x": 0.185,
+    "y": -0.135,
+    "z": 0.37,
+    "yaw": 0,
+    "pitch": -0.02,
+    "roll": 0.02
+  },
+  "viewport": "1280x720",
+  "visible_surface_fraction": {
+    "1_a0-model_game-rest_fov70": 0.632,
+    "1_a0-model_game-rest_fov90": 0.851,
+    "2_a01-model_game-rest_fov70": 0.759,
+    "2_a01-model_game-rest_fov90": 0.964,
+    "3_a01-model_proposed-rest_fov70": 0.92,
+    "3_a01-model_proposed-rest_fov90": 1
+  },
+  "screen_points_from_top_left": {
+    "1_a0-model_game-rest_fov70": {
+      "socket_muzzle": [
+        0.66,
+        0.715
+      ],
+      "socket_grip_r": [
+        0.831,
+        1.108
+      ],
+      "socket_sight_rear": [
+        0.828,
+        0.832
+      ],
+      "socket_sight_front": [
+        0.664,
+        0.679
+      ]
+    },
+    "1_a0-model_game-rest_fov90": {
+      "socket_muzzle": [
+        0.612,
+        0.65
+      ],
+      "socket_grip_r": [
+        0.732,
+        0.926
+      ],
+      "socket_sight_rear": [
+        0.73,
+        0.732
+      ],
+      "socket_sight_front": [
+        0.615,
+        0.625
+      ]
+    },
+    "2_a01-model_game-rest_fov70": {
+      "socket_muzzle": [
+        0.644,
+        0.696
+      ],
+      "socket_grip_r": [
+        0.776,
+        1.016
+      ],
+      "socket_sight_rear": [
+        0.774,
+        0.781
+      ],
+      "socket_sight_front": [
+        0.647,
+        0.663
+      ]
+    },
+    "2_a01-model_game-rest_fov90": {
+      "socket_muzzle": [
+        0.601,
+        0.637
+      ],
+      "socket_grip_r": [
+        0.694,
+        0.862
+      ],
+      "socket_sight_rear": [
+        0.692,
+        0.697
+      ],
+      "socket_sight_front": [
+        0.603,
+        0.614
+      ]
+    },
+    "3_a01-model_proposed-rest_fov70": {
+      "socket_muzzle": [
+        0.635,
+        0.635
+      ],
+      "socket_grip_r": [
+        0.728,
+        0.894
+      ],
+      "socket_sight_rear": [
+        0.728,
+        0.681
+      ],
+      "socket_sight_front": [
+        0.637,
+        0.603
+      ]
+    },
+    "3_a01-model_proposed-rest_fov90": {
+      "socket_muzzle": [
+        0.594,
+        0.595
+      ],
+      "socket_grip_r": [
+        0.659,
+        0.776
+      ],
+      "socket_sight_rear": [
+        0.66,
+        0.627
+      ],
+      "socket_sight_front": [
+        0.596,
+        0.572
+      ]
+    }
+  }
+}

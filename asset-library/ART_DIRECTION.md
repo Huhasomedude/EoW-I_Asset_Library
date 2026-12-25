@@ -57,3 +57,9 @@ Wear follows use: edges and grips polish, recesses collect grime. No uniform noi
 1. Is `WALSEN ARMS CO.` acceptable as the in-world maker?
 2. Should the tally tag become canon (and a collectible)?
 3. How far should the Hollowing go on later variants? Recommendation: change posture and proportion before adding damage.
+
+## Added in A0.1 (still evolving)
+- **Walsen Arms grammar:** serviceable with visible fasteners; mine-drill plumbing; orange only where a hand goes; brass only where there is information. Details in `walsen-arms/documentation/`.
+- **People first, then damage.** A Hollowed character needs a readable former job (clothes, tally tag) before any scar.
+- **Recognition travels:** eyes, then head, then body. Use it for every Hollowed variation.
+- **Colour caution:** avoid saturated red on the torso of a character; at game distance it reads as a wound.

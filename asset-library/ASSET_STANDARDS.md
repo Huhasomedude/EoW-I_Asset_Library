@@ -25,7 +25,8 @@ Comrade Game's prototypes were saved with Blender 5.0.1. 4.5 opens neither direc
 
 Root `<WeaponName>`. Moving parts are separate child nodes with pivots at their mechanical axis: `body`, `slide`, `barrel`, `magazine`, `trigger`, `hammer`.
 
-Sockets are empties: `socket_muzzle`, `socket_eject`, `socket_grip_r`, `socket_grip_l`, `socket_magwell`, `socket_sight_rear`, `socket_sight_front`; later `socket_attach_<name>`.
+Sockets are empties: `socket_muzzle`, `socket_eject`, `socket_grip_r`, `socket_grip_l`, `socket_magwell`, `socket_sight_rear`, `socket_sight_front`, `socket_trigger`, `socket_slide_grab_l/r` (children of `slide`), `socket_mag_grab` (child of `magazine`); later `socket_attach_<name>`.
+The weapon root origin is on the bore line's vertical datum (bore 27 mm above) and longitudinally placed so the grip and trigger match the game's viewmodel.
 
 Procedural motion belongs to the game: slide travels along local −Z, magazine drops along −Y. **[game]**
 
@@ -52,7 +53,8 @@ Names keep the prototype's convention **[game]**; `Jaw` is new. `.L` is the char
 | Game state **[game]** | Townie clip | Length | Loop |
 | --- | --- | --- | --- |
 | idle | `Townie_Idle` | 4.0 s | yes |
-| wander, pursue | `Townie_Shamble` (scale playback to speed) | 1.6 s | yes |
+| wander (1.0 m/s), investigate movement (1.7) | `Townie_Shamble`, rate = speed / 1.0 | 1.0 s | yes |
+| pursue (2.7 m/s) | `Townie_Pursue`, rate = speed / 2.7 (experimental) | 0.73 s | yes |
 | detect | `Townie_Detect` (`RECOGNISE_SECONDS` 0.6) | 0.6 s | no |
 | investigate | `Townie_Investigate` | 3.2 s | yes |
 | windup, strike, recover | `Townie_Attack` (0.6 / 0.14 / 1.2 s; hit lands 0.60–0.74) | 1.93 s | no |
@@ -70,8 +72,8 @@ Names keep the prototype's convention **[game]**; `Jaw` is new. `.L` is the char
 
 | Class | Triangles | Texture sets |
 | --- | --- | --- |
-| First-person weapon | ≤ 40k | 1 × 2048 |
-| Standard enemy | ≤ 70k (LODs needed before crowds) | 2 × 2048 + flats |
+| First-person weapon | ≤ 55k (raised in A0.1, proposal) | 1 × 2048 + flat stamp materials |
+| Standard enemy | ≤ 80k (raised in A0.1, proposal; LODs needed before crowds) | 2 × 2048 + flats |
 
 ## GLB export settings
 
@@ -80,3 +82,11 @@ Y-up, normals, UVs, tangents on (triangulate first), skins on, animation mode `A
 ## Definition of done
 
 Each asset folder has `source/*.blend`, `scripts/`, `export/*.glb`, `textures/`, `previews/` (Blender **and** Babylon), `asset.json`, `README.md`, `BRIEF.md`. `node tools/validation/validate.mjs` passes, the renders have been looked at, and the owner has approved. Only `status: "approved"` assets may be pinned by the game.
+
+## A0.1 additions
+- **Face bones** (children of `Head`): `Eye.L`, `Eye.R`, `Lid.L`, `Lid.R`. +X on a lid closes it; +Z on an eye looks to the character's left. The game may override the eyes to track the player.
+- **Locomotion** clips are in place; each records its authored ground speed in `asset.json`. A planted foot must slide less than 0.05 m/s (`tools/validation/feet.mjs`).
+- **Legs** are solved with IK at authoring time and baked to rotations; the game needs no IK.
+- **Rest (bind) pose** is not an animation and is never listed with clips.
+- **Manufacturer marks** are geometry from `tools/brand/`, never system fonts.
+- **Suggested blend-in times (s):** Detect 0.06, Pursue 0.2, Attack 0.12, Shamble 0.25, Hurt 0.04, Death 0.08.

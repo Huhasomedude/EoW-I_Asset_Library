@@ -1,19 +1,18 @@
-# Hollowed Townie: prototype P1
+# Hollowed Townie: revision P2 (A0.1)
 
-**Not approved. Not integrated.** See `BRIEF.md`; measured numbers are in `stats.json`.
+**Awaiting review. Not approved, not integrated.** See `BRIEF.md`, `stats.json`, `asset.json`.
 
-Pipeline: signed-distance sculpt (`tools/blender/sdf.py`) → vertex paint → decimate → high-to-low bake → rig → 7 clips (`scripts/townie_clips.py`).
+Pipeline: signed-distance sculpt → vertex paint → decimate → high-to-low bake → rig (25 bones) → 8 clips (IK legs).
 
-## Integration note (important)
+- `previews/` Babylon.js renders of the export; `previews/blender_*` Cycles renders; `animations/` recorded playback.
+- `Townie_Pursue` is new and experimental. The other seven are revisions.
 
-Babylon culls skinned meshes by their bind-pose bounds. In our first test **the head disappeared during Death**. Set `mesh.alwaysSelectAsActiveMesh = true` on skinned meshes, or refresh bounds each frame. The same stale bounds will affect picking and hit detection.
+## Integration notes
+- Babylon culls skinned meshes by their bind-pose bounds: set `alwaysSelectAsActiveMesh`, or the head can vanish. Check hit detection too.
+- Scale locomotion playback by actual speed / authored speed (Shamble 1.0 m/s, Pursue 2.7 m/s).
 
 ## Known weaknesses
-
-- Hair is ribbon strands and looks spiky close up.
-- Upper lids read as separate rings; nostrils and ear interiors are soft; face planes are smoother than the brief wants.
-- Decimated topology, not edge loops: fine at this posture, not suitable for facial animation beyond the jaw.
-- Weights are computed, not painted. Shoulders and hips need a dedicated deformation pass. Fingers and toes have no bones.
-- Cloth detail is shallow; pockets and seams are painted, not modelled.
-- Clips are pose-keyed with automatic grounding: no foot locking, so the shamble will slide unless speed is matched. Contact and weight need an animator's eye on video, which I have only checked as stills.
-- One variant only, no LODs, 14 separate meshes (merge before crowds).
+- Face texture is noisy; lips, nostrils and teeth are soft; no lashes; no facial shapes beyond jaw, lids and eyes.
+- Hair is flat ribbon strands. Jacket edges are lumpy. Weights are computed, not painted. Fingers have no bones.
+- Decimated topology, no edge loops, no LOD; many separate meshes (merge by material before crowds).
+- Animation is procedural keyframing, not an animator's pass or motion capture.

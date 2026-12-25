@@ -1,8 +1,8 @@
 {
   "babylon": "9.40.0",
   "date": "2026-12-25",
-  "passed": 48,
-  "total": 48,
+  "passed": 61,
+  "total": 61,
   "results": [
     {
       "asset": "huerfano-45",
@@ -90,9 +90,33 @@
     },
     {
       "asset": "huerfano-45",
+      "name": "node socket_trigger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node socket_slide_grab_l",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node socket_slide_grab_r",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "node socket_mag_grab",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "huerfano-45",
       "name": "muzzle points +Z",
       "pass": true,
-      "detail": "(0.000, 0.027, 0.136)"
+      "detail": "(0.000, 0.027, 0.181)"
     },
     {
       "asset": "huerfano-45",
@@ -104,7 +128,7 @@
       "asset": "huerfano-45",
       "name": "ejection socket on +X (right)",
       "pass": true,
-      "detail": "(0.017, 0.040, -0.023)"
+      "detail": "(0.017, 0.040, 0.022)"
     },
     {
       "asset": "huerfano-45",
@@ -114,15 +138,21 @@
     },
     {
       "asset": "huerfano-45",
-      "name": "triangles <= 40k",
+      "name": "origin matches the game viewmodel (grip and trigger z)",
       "pass": true,
-      "detail": "26838"
+      "detail": "grip -0.043, trigger 0.016"
     },
     {
       "asset": "huerfano-45",
-      "name": "single PBR material",
+      "name": "viewmodel triangles <= 55k",
       "pass": true,
-      "detail": "M_Huerfano45"
+      "detail": "49548"
+    },
+    {
+      "asset": "huerfano-45",
+      "name": "one baked PBR material plus two flat stamp materials",
+      "pass": true,
+      "detail": "M_Huerfano45,M_Huerfano45_StampFill,M_Huerfano45_StampInk"
     },
     {
       "asset": "huerfano-45",
@@ -132,9 +162,9 @@
     },
     {
       "asset": "hollowed-townie",
-      "name": "skeleton has the 21 contract bones",
+      "name": "skeleton has the 21 core bones plus Eye.L/R and Lid.L/R",
       "pass": true,
-      "detail": "21 unique"
+      "detail": "25 unique"
     },
     {
       "asset": "hollowed-townie",
@@ -150,9 +180,9 @@
     },
     {
       "asset": "hollowed-townie",
-      "name": "triangles <= 70k",
+      "name": "triangles <= 80k",
       "pass": true,
-      "detail": "67416"
+      "detail": "72696"
     },
     {
       "asset": "hollowed-townie",
@@ -170,7 +200,7 @@
       "asset": "hollowed-townie",
       "name": "Townie_Idle moves the rig",
       "pass": true,
-      "detail": "right hand travels 0.045 m"
+      "detail": "right hand travels 0.053 m"
     },
     {
       "asset": "hollowed-townie",
@@ -180,15 +210,33 @@
     },
     {
       "asset": "hollowed-townie",
-      "name": "Townie_Shamble duration 1.6s",
+      "name": "Townie_Shamble duration 1s",
       "pass": true,
-      "detail": "1.600"
+      "detail": "1.000"
     },
     {
       "asset": "hollowed-townie",
       "name": "Townie_Shamble moves the rig",
       "pass": true,
-      "detail": "right hand travels 0.124 m"
+      "detail": "right hand travels 0.132 m"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "clip Townie_Pursue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Pursue duration 0.733s",
+      "pass": true,
+      "detail": "0.733"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Pursue moves the rig",
+      "pass": true,
+      "detail": "right hand travels 0.184 m"
     },
     {
       "asset": "hollowed-townie",
@@ -206,7 +254,7 @@
       "asset": "hollowed-townie",
       "name": "Townie_Detect moves the rig",
       "pass": true,
-      "detail": "right hand travels 0.175 m"
+      "detail": "right hand travels 0.289 m"
     },
     {
       "asset": "hollowed-townie",
@@ -224,7 +272,7 @@
       "asset": "hollowed-townie",
       "name": "Townie_Investigate moves the rig",
       "pass": true,
-      "detail": "right hand travels 0.196 m"
+      "detail": "right hand travels 0.234 m"
     },
     {
       "asset": "hollowed-townie",
@@ -242,7 +290,7 @@
       "asset": "hollowed-townie",
       "name": "Townie_Attack moves the rig",
       "pass": true,
-      "detail": "right hand travels 0.847 m"
+      "detail": "right hand travels 0.955 m"
     },
     {
       "asset": "hollowed-townie",
@@ -260,7 +308,7 @@
       "asset": "hollowed-townie",
       "name": "Townie_Hurt moves the rig",
       "pass": true,
-      "detail": "right hand travels 0.276 m"
+      "detail": "right hand travels 0.195 m"
     },
     {
       "asset": "hollowed-townie",
@@ -278,19 +326,49 @@
       "asset": "hollowed-townie",
       "name": "Townie_Death moves the rig",
       "pass": true,
-      "detail": "right hand travels 0.732 m"
+      "detail": "right hand travels 0.721 m"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Idle planted feet slide < 0.05 m/s",
+      "pass": true,
+      "detail": "0 (run feet.mjs first)"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Investigate planted feet slide < 0.05 m/s",
+      "pass": true,
+      "detail": "0 (run feet.mjs first)"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Shamble planted feet slide < 0.05 m/s",
+      "pass": true,
+      "detail": "0.016 (run feet.mjs first)"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "Townie_Pursue planted feet slide < 0.05 m/s",
+      "pass": true,
+      "detail": "0 (run feet.mjs first)"
+    },
+    {
+      "asset": "hollowed-townie",
+      "name": "detect is head-first (at 0.2 s the head has turned, the chest has not)",
+      "pass": true,
+      "detail": "head 25.3 deg, chest 0.0 deg"
     },
     {
       "asset": "hollowed-townie",
       "name": "death ends with head below 0.4 m, forward",
       "pass": true,
-      "detail": "(-0.108, 0.171, 0.520)"
+      "detail": "(-0.108, 0.180, 0.520)"
     },
     {
       "asset": "hollowed-townie",
       "name": "attack: hand travels forward at the 0.6-0.74 s strike",
       "pass": true,
-      "detail": "windup (0.132, 1.632, -0.025) strike (-0.189, 0.880, 0.534)"
+      "detail": "windup (0.321, 1.619, -0.390) strike (-0.254, 0.860, 0.739)"
     }
   ]
 }

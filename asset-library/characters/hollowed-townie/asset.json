@@ -2,13 +2,35 @@
   "id": "hollowed-townie",
   "name": "Hollowed Townie",
   "type": "character",
-  "status": "prototype",
-  "version": "0.1.0",
+  "status": "awaiting-review",
+  "version": "0.2.0",
   "author": "Comrade Art",
   "source": "source/hollowed-townie.blend",
   "script": "scripts/build_townie.py",
   "export": "export/hollowed-townie.glb",
-  "materials": ["M_Townie_Skin", "M_Townie_Cloth", "M_Townie_* flats"],
   "licence": "../../LICENSE.md",
-  "gameContract": { "forward": "+Z", "origin": "ground, between feet" }
+  "gameContract": {
+    "forward": "+Z",
+    "origin": "ground, between feet"
+  },
+  "clips": [
+    "Townie_Idle",
+    "Townie_Shamble",
+    "Townie_Pursue",
+    "Townie_Detect",
+    "Townie_Investigate",
+    "Townie_Attack",
+    "Townie_Hurt",
+    "Townie_Death"
+  ],
+  "groundSpeed_mps": {
+    "Townie_Shamble": 1.0,
+    "Townie_Pursue": 2.7
+  },
+  "extraBones": [
+    "Eye.L",
+    "Eye.R",
+    "Lid.L",
+    "Lid.R"
+  ]
 }

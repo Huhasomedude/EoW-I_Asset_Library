@@ -28,7 +28,10 @@ python characters/hollowed-townie/scripts/build_townie.py
 
 cd tools/validation && npm install && npx playwright install chromium
 npm run validate   # contract checks
-npm run render     # Babylon.js screenshots of the exported GLBs
+node feet.mjs "" feet-report.json   # planted-foot skate (run before validate)
+npm run render     # Babylon.js stills of the exported GLBs
+node firstperson.mjs   # viewmodel framing study
+node animate.mjs   # animation playback to MP4 (needs ffmpeg)
 ```
 
 `EOW_QUICK=1` gives a fast low-resolution build. On a headless Linux box `bpy` also needs `libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1`.
@@ -38,3 +41,8 @@ npm run render     # Babylon.js screenshots of the exported GLBs
 ```sh
 git submodule add <library-url> assets/library   # then pin an approved commit
 ```
+
+## A0.1 layout additions
+- `walsen-arms/` manufacturer identity (`tools/brand/walsen.py` is the source).
+- `docs/a0_1/` art assessment, technical report, VR readiness. `CHANGELOG.md` lists changes.
+- `python tools/package_handoff.py <previous-library> <out.zip>` builds the downloadable milestone archive.
