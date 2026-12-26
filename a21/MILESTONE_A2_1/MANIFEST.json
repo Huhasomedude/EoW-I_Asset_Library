@@ -1,0 +1,344 @@
+{
+ "milestone": "A2.1",
+ "asset": "Walsen S12 Stoper P2",
+ "note": "Every file listed is in the archive. MANIFEST.json cannot list its own hash.",
+ "fileCountExcludingManifest": 56,
+ "files": [
+  {
+   "path": "CHANGELOG.md",
+   "bytes": 589,
+   "sha256": "15c78585f4aa6f47c261e9ff01040f56277c522e217fa859693b41bfd959bd1a",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "DESIGN_ASSESSMENT.md",
+   "bytes": 3407,
+   "sha256": "ef7dd19688254af2fe7a1719d8fba12f81a0c6c0d16e3cd1fd14938c27770f89",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1281,
+   "sha256": "8a3d4d55645d3d47f8e64ad7b099aa8a52b53e41e118c3e3fc3a6c2798ffc616",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "build-instructions/BUILD.md",
+   "bytes": 860,
+   "sha256": "0b72085fd1f1a4ddee0b2fd60150b4911b868c7e1eb4586673a2d627794c0ae4",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "build-instructions/verify.py",
+   "bytes": 1238,
+   "sha256": "231bb6690abdcf01657f942c77b184fecb136387309960b3fb5d547e115b9ec5",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "concepts/concept-a/NOTES.md",
+   "bytes": 531,
+   "sha256": "644987747971a2cda70871b7053db753c924eeb3713fdb6655d59a2ab18c189c",
+   "category": "reference-record (owner screenshot or note)"
+  },
+  {
+   "path": "concepts/concept-a/a2_review_screenshot.png",
+   "bytes": 113634,
+   "sha256": "d26ddd715d632df1d6185aab141fd12059f8d4aa945d7d504e6b9fddae4f9fc2",
+   "category": "reference-record (owner screenshot or note)"
+  },
+  {
+   "path": "concepts/concept-b/NOTES.md",
+   "bytes": 535,
+   "sha256": "bd982fdd80bb5babd52a83cdbb6e35f544ddc53850fe68836c476613d76a3bd3",
+   "category": "reference-record (owner screenshot or note)"
+  },
+  {
+   "path": "concepts/concept-b/a2_review_screenshot.png",
+   "bytes": 136029,
+   "sha256": "5b8ae3dd6f6a8ee345bd2be8d259b1d4c48251a94480b08bef9f2bd2c4057451",
+   "category": "reference-record (owner screenshot or note)"
+  },
+  {
+   "path": "concepts/concept-c/NOTES.md",
+   "bytes": 503,
+   "sha256": "d9f26e151496c44f6ec542db759c720e063901f43014aa8ecb4f8910bd3e4937",
+   "category": "reference-record (owner screenshot or note)"
+  },
+  {
+   "path": "concepts/concept-c/a2_review_screenshot.png",
+   "bytes": 129427,
+   "sha256": "9a3b7875e23c27cca20d4a703b5a39d51f888a5f213e5a47e1205b4b4ae93366",
+   "category": "reference-record (owner screenshot or note)"
+  },
+  {
+   "path": "documentation/ASSET_SPECIFICATION.md",
+   "bytes": 2968,
+   "sha256": "98bc99e6ca7e2f1c973531d410bc86e13105ee20e9324e252eb67ac4652e1730",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "documentation/DESIGN_BRIEF.md",
+   "bytes": 1446,
+   "sha256": "fbb9ccf2c93162145f5be431806b293e5311ceb7df1b690d15943544e9fd1d4e",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "documentation/VR_READINESS.md",
+   "bytes": 896,
+   "sha256": "0b733ad454cad131bdb3061f454c1e093b4e6a3bae56e143eb4282e4bee3c98c",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "shotgun/metadata/asset.json",
+   "bytes": 712,
+   "sha256": "6581ca3b9119afe69a048881b98e1b505ae8d75b1a5a15237cc5a43054d1ddfb",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "shotgun/metadata/first_person.json",
+   "bytes": 857,
+   "sha256": "1e975a3e37947dd056db86d89072f3207c50d796c82592b3f5c84a94b182a53f",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "shotgun/metadata/intersections.json",
+   "bytes": 121,
+   "sha256": "9693053faa026c4823668f29d15eefc1633b268710c37c9935a8c382457c4d7a",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "shotgun/metadata/stats.json",
+   "bytes": 2574,
+   "sha256": "1cefbb967cf4125cf3c2a7d3bd92b4fb36f4da41cdb6424dbfee227983039edb",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "shotgun/metadata/validation.json",
+   "bytes": 6366,
+   "sha256": "4bdb5d241092cf2cffcb1fcfb87ececf21c4c3e348092bf1bccb6c00a389ea63",
+   "category": "new document or metadata"
+  },
+  {
+   "path": "shotgun/models/walsen_s12_stoper.glb",
+   "bytes": 6643476,
+   "sha256": "7299fa33bb1fe3d005d27aba9fe372751134f0f19cfdcc11b94863fd1c9da3b1",
+   "category": "export (P2, awaiting approval)"
+  },
+  {
+   "path": "shotgun/previews/animation/pump_first_person.mp4",
+   "bytes": 35459,
+   "sha256": "039828c6f34cdfa6bb0d0d6b5d3e5e138d86b81fd785364aeb3d7a52e9e92b22",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/animation/pump_side_with_hands.mp4",
+   "bytes": 42528,
+   "sha256": "03c176467f7ce15f8bf986fee3cf951e37dc522765dc19f831e71ff539bdd83c",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/animation/pump_three_quarter.mp4",
+   "bytes": 44845,
+   "sha256": "e3ffe9172519ad5db762655a6b17246d240ae435699dceafb5bfe6c5269c9316",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/animation/trigger_close.mp4",
+   "bytes": 46461,
+   "sha256": "4fe84e7a0bad9a8437b98e666517ee6b0e9c2d61f463cab005e5e1d8dc370302",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/babylon/front_head.png",
+   "bytes": 263495,
+   "sha256": "2dfa288d885fdadfd916d83ed0a97df2422dddc9ce636323c9a661cd6e5abd56",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/babylon/grip_close.png",
+   "bytes": 728842,
+   "sha256": "97dae35fbe8d6a8b17b8712d3f73e26818956eecc3f3d06b56d0e87f64c74748",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/babylon/rear_right.png",
+   "bytes": 343657,
+   "sha256": "7d5813afa83044a4e9cdd8cf2173f94caad661e5231a1bd5c0861e85b34c7a13",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/babylon/side_left.png",
+   "bytes": 345178,
+   "sha256": "745105b9c58136275b5a1550cda634d1dbbf2bdf4742ea4b099951da83d4894a",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/babylon/three_quarter.png",
+   "bytes": 371445,
+   "sha256": "0f20bb3874ea33713b41a212b11ac19c7d93940a0c9e2657c004effc6cab69e9",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/babylon/top.png",
+   "bytes": 257910,
+   "sha256": "97be436a644c19cafb57aa0b52b05cb535e46888b165fca69f23d80604c4c53f",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/blender/detail_receiver.png",
+   "bytes": 1517816,
+   "sha256": "e2b774c14552cadc035ff23ba642cbcc9a174b5c0a141aad7d978f97ad0fdc95",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/blender/hero.png",
+   "bytes": 1620311,
+   "sha256": "67730d1477161e2456a96173ce82197588bc07cef73417216a76d62404889cee",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/blender/rear_right.png",
+   "bytes": 1658400,
+   "sha256": "c3e4852b797b15be3296fabbbf76b075c8a27bf88405375ed249904751b2746e",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/blender/side_left.png",
+   "bytes": 1110589,
+   "sha256": "f191eff216438a31e2ea00d34a74f02b4b9ca5f7c5af15a211f3cdca14056cfd",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/comparisons/p1_first_person_screenshot.png",
+   "bytes": 72265,
+   "sha256": "34c6f3fed7a2e5c7e89e9b973a2ca137255a010fbfc660856f64d93f5812555d",
+   "category": "reference-record (P1 screenshot)"
+  },
+  {
+   "path": "shotgun/previews/comparisons/silhouette_p1_vs_p2.png",
+   "bytes": 25442,
+   "sha256": "0b195b4565adeac38d12cd77ea982a7aed0f07c8bab16d1a407ceadde5d183a1",
+   "category": "reference-record (P1 screenshot)"
+  },
+  {
+   "path": "shotgun/previews/first_person/comparison_pistol_rest.png",
+   "bytes": 323460,
+   "sha256": "678916dffdd4f9c03f787bdbaa2955416b91124ad29bc4025714c7208e7db662",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/first_person/placeholder_hands_left.png",
+   "bytes": 320737,
+   "sha256": "831a57e3a085d159c76c1ed81b944088b183ecca53adade2a2a0ede8c63f19d6",
+   "category": "experimental study"
+  },
+  {
+   "path": "shotgun/previews/first_person/placeholder_hands_right.png",
+   "bytes": 353290,
+   "sha256": "07fdb40f802d8bd11bc9514aac0782ca73847942ad3f00fc6970e30f97215ece",
+   "category": "experimental study"
+  },
+  {
+   "path": "shotgun/previews/first_person/placeholder_hands_three_quarter.png",
+   "bytes": 352755,
+   "sha256": "9760cdf82b13cd912b2fe82f9419bed8b89d24fefc400a423955d618b1b430f4",
+   "category": "experimental study"
+  },
+  {
+   "path": "shotgun/previews/first_person/weapon_only.png",
+   "bytes": 354475,
+   "sha256": "940c4810c838a2fc8dc7a725a5c9ea1847bd310b81b500477d755cac93e3c590",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/first_person/with_placeholder_hands.png",
+   "bytes": 373484,
+   "sha256": "51bc8d251ce73f3a93110853bb250e05f8396ef82efd4958257a505bd08f143a",
+   "category": "experimental study"
+  },
+  {
+   "path": "shotgun/previews/silhouettes/side_0120px.png",
+   "bytes": 1790,
+   "sha256": "4e5ae6619c383db4e54c2d4e6979a2975f0c3dabce51a7524d6989e1ff8bbf28",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/silhouettes/side_0240px.png",
+   "bytes": 4014,
+   "sha256": "e87f86120bda95365d271a94d2a123bb2858138da869fc2870a9aabc0e05c4e3",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/silhouettes/side_0480px.png",
+   "bytes": 8273,
+   "sha256": "f02188f53e467bf2aa9cae7ebfa655bc80fd3a30a55cbacc6e11afe31555a439",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/previews/silhouettes/side_1200px.png",
+   "bytes": 19246,
+   "sha256": "1b2bc743f24b9ab84cf9d8c7e032218d51c626072449395b5e60c3adf59db4d9",
+   "category": "preview-only"
+  },
+  {
+   "path": "shotgun/scripts/build_s12.py",
+   "bytes": 40640,
+   "sha256": "9526ac87610395ba7199e4e3478095a17fde043ed9899571de83c458a530dfa0",
+   "category": "revision (P2 source, rebuilt)"
+  },
+  {
+   "path": "shotgun/scripts/check_pump.py",
+   "bytes": 1508,
+   "sha256": "be9736d485eea5497b649f7a3561e230c96b399ae54776b5ba6db179d752c5d3",
+   "category": "revision (P2 source, rebuilt)"
+  },
+  {
+   "path": "shotgun/scripts/validation/page.mjs",
+   "bytes": 7898,
+   "sha256": "4e9d616818e96417f2c57795dac9dab0ac9bc89c6379c1a6ecae8d0455fcb30f",
+   "category": "revision (P2 source, rebuilt)"
+  },
+  {
+   "path": "shotgun/scripts/validation/run.mjs",
+   "bytes": 7296,
+   "sha256": "2c122888b412dc40e9ad81e59ef50097416609465059da2f992fd83d8facc3b9",
+   "category": "revision (P2 source, rebuilt)"
+  },
+  {
+   "path": "shotgun/scripts/validation/studio.mjs",
+   "bytes": 1751,
+   "sha256": "a45f38634652e9992800449e7622e92d3a78c4082a43c46be7b487a6cba84c56",
+   "category": "revision (P2 source, rebuilt)"
+  },
+  {
+   "path": "shotgun/scripts/walsen.py",
+   "bytes": 7367,
+   "sha256": "89786091c0935d4521644f55472c166a7cf5297527a42e2ccd073cf7c11561c3",
+   "category": "revision (P2 source, rebuilt)"
+  },
+  {
+   "path": "shotgun/source/walsen_s12_stoper.blend",
+   "bytes": 6068790,
+   "sha256": "e8531897ebe30bf61087b0d8c16f09bf8c3967f27c7f245dc1c792eba804c153",
+   "category": "revision (P2 source, rebuilt)"
+  },
+  {
+   "path": "shotgun/textures/T_S12_BaseColor.png",
+   "bytes": 2162328,
+   "sha256": "37bdded1a337651ec043e11feb2b3c35276061f1292630fae428c1fee2361fa4",
+   "category": "export (P2, awaiting approval)"
+  },
+  {
+   "path": "shotgun/textures/T_S12_Normal.png",
+   "bytes": 640679,
+   "sha256": "d22aeafe7ec7a918d2f2dc549561efd8d75418766637bd94cb9292572a1f3683",
+   "category": "export (P2, awaiting approval)"
+  },
+  {
+   "path": "shotgun/textures/T_S12_ORM.png",
+   "bytes": 2270727,
+   "sha256": "0e9f670aede4a352242d95c9cb727fc7233da3b832be05a9c94234b7d517d448",
+   "category": "export (P2, awaiting approval)"
+  }
+ ]
+}

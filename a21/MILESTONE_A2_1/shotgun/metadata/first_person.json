@@ -1,0 +1,58 @@
+{
+  "status": "provisional - do not finalise before real hands exist",
+  "verticalFovDeg": 70,
+  "aspect": "16:9",
+  "rest": {
+    "position": [
+      0.2,
+      -0.155,
+      0.3
+    ],
+    "yaw": -0.1,
+    "roll": 0.04
+  },
+  "screenFractions": {
+    "weapon_only": {
+      "grip": [
+        0.768,
+        0.869
+      ],
+      "support": [
+        0.595,
+        0.669
+      ],
+      "muzzle": [
+        0.551,
+        0.542
+      ]
+    },
+    "with_placeholder_hands": {
+      "grip": [
+        0.768,
+        0.869
+      ],
+      "support": [
+        0.595,
+        0.669
+      ],
+      "muzzle": [
+        0.551,
+        0.542
+      ]
+    },
+    "comparison_pistol_rest": {
+      "grip": [
+        0.736,
+        0.857
+      ],
+      "support": [
+        0.596,
+        0.674
+      ],
+      "muzzle": [
+        0.557,
+        0.551
+      ]
+    }
+  }
+}

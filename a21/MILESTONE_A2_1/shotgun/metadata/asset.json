@@ -1,0 +1,17 @@
+{
+  "name": "Walsen Arms Co. S12 Stoper",
+  "id": "s12-stoper",
+  "designation": "S12",
+  "prototypeSerial": "S12-0007",
+  "revision": "P2",
+  "status": "awaiting-owner-review",
+  "approved": false,
+  "integratedInGame": false,
+  "fictionalNonFunctionalProp": true,
+  "model": "models/walsen_s12_stoper.glb",
+  "source": "source/walsen_s12_stoper.blend",
+  "buildScript": "scripts/build_s12.py",
+  "origin": "Original design by Comrade Art. P2 reconstructed from A2 review screenshots of P1.",
+  "license": "Project-original; governed by asset-library/LICENSE.md",
+  "thirdPartyAssets": "None. Lettering and mark from Walsen Arms walsen.py. Airsoft screenshots were style reference only and are not included."
+}

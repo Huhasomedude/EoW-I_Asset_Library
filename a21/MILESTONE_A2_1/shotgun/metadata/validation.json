@@ -1,0 +1,322 @@
+{
+  "engine": "@babylonjs/core 9.40.0 + loaders 9.40.0, headless Chromium (SwiftShader)",
+  "passed": 63,
+  "total": 63,
+  "checks": [
+    {
+      "name": "GLB loads in Babylon.js 9.40.0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "triangles within 55k first-person budget",
+      "ok": true,
+      "detail": "34246"
+    },
+    {
+      "name": "triangles match build stats",
+      "ok": true,
+      "detail": "34246 / 34246"
+    },
+    {
+      "name": "three textures (base, normal, ORM) in one set",
+      "ok": true,
+      "detail": "36"
+    },
+    {
+      "name": "materials use M_S12_ prefix",
+      "ok": true,
+      "detail": "M_S12_Gunmetal M_S12_Steel M_S12_Brass M_S12_Ink M_S12_Graphite M_S12_Walnut M_S12_Oxide M_S12_Hull M_S12_Rubber"
+    },
+    {
+      "name": "every mesh has UVs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every mesh has tangents",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no hand geometry in the asset",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node receiver",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node sight_rear",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node barrel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node shroud",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node tube",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node front_head",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node bolt_r",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node bolt_l",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node sight_front",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node pump",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node trigger_guard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node trigger",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node grip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node stock",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node cheek",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node carrier",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node shell_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node shell_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node shell_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node plate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ten sockets",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "name": "socket_grip_r position",
+      "ok": true,
+      "detail": "0.0000, 0.0000, 0.0000"
+    },
+    {
+      "name": "socket_grip_r parent S12Stoper",
+      "ok": true,
+      "detail": "S12Stoper"
+    },
+    {
+      "name": "socket_grip_l position",
+      "ok": true,
+      "detail": "0.0000, -0.0060, 0.3840"
+    },
+    {
+      "name": "socket_grip_l parent pump",
+      "ok": true,
+      "detail": "pump"
+    },
+    {
+      "name": "socket_muzzle position",
+      "ok": true,
+      "detail": "0.0000, 0.0960, 0.7010"
+    },
+    {
+      "name": "socket_muzzle parent S12Stoper",
+      "ok": true,
+      "detail": "S12Stoper"
+    },
+    {
+      "name": "socket_eject position",
+      "ok": true,
+      "detail": "0.0270, 0.0930, 0.0950"
+    },
+    {
+      "name": "socket_eject parent S12Stoper",
+      "ok": true,
+      "detail": "S12Stoper"
+    },
+    {
+      "name": "socket_magwell position",
+      "ok": true,
+      "detail": "0.0000, -0.0010, 0.1300"
+    },
+    {
+      "name": "socket_magwell parent S12Stoper",
+      "ok": true,
+      "detail": "S12Stoper"
+    },
+    {
+      "name": "socket_sight_rear position",
+      "ok": true,
+      "detail": "0.0000, 0.1405, -0.0020"
+    },
+    {
+      "name": "socket_sight_rear parent S12Stoper",
+      "ok": true,
+      "detail": "S12Stoper"
+    },
+    {
+      "name": "socket_sight_front position",
+      "ok": true,
+      "detail": "0.0000, 0.1430, 0.5830"
+    },
+    {
+      "name": "socket_sight_front parent S12Stoper",
+      "ok": true,
+      "detail": "S12Stoper"
+    },
+    {
+      "name": "socket_trigger position",
+      "ok": true,
+      "detail": "0.0000, 0.0000, 0.0490"
+    },
+    {
+      "name": "socket_trigger parent S12Stoper",
+      "ok": true,
+      "detail": "S12Stoper"
+    },
+    {
+      "name": "socket_stock position",
+      "ok": true,
+      "detail": "0.0000, 0.0320, -0.3380"
+    },
+    {
+      "name": "socket_stock parent S12Stoper",
+      "ok": true,
+      "detail": "S12Stoper"
+    },
+    {
+      "name": "socket_shell_grab position",
+      "ok": true,
+      "detail": "0.0372, -0.0270, 0.1040"
+    },
+    {
+      "name": "socket_shell_grab parent S12Stoper",
+      "ok": true,
+      "detail": "S12Stoper"
+    },
+    {
+      "name": "origin is the primary grip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "muzzle is forward (+Z)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "butt is rearward (-Z)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "overall length 1.02-1.06 m",
+      "ok": true,
+      "detail": "1.0388"
+    },
+    {
+      "name": "clips are exactly S12_Pump and S12_Trigger",
+      "ok": true,
+      "detail": "S12_Pump,S12_Trigger"
+    },
+    {
+      "name": "pump clip 0.73 s",
+      "ok": true,
+      "detail": "0.733"
+    },
+    {
+      "name": "trigger clip 0.33 s",
+      "ok": true,
+      "detail": "0.333"
+    },
+    {
+      "name": "pump clip moves only the pump",
+      "ok": true,
+      "detail": "pump"
+    },
+    {
+      "name": "trigger clip moves only the trigger",
+      "ok": true,
+      "detail": "trigger"
+    },
+    {
+      "name": "support socket travels 85 mm with the pump",
+      "ok": true,
+      "detail": "0.0850"
+    },
+    {
+      "name": "support socket returns to rest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "primary grip stays still during pump",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "trigger rotates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no unintended moving-part intersections (Blender BVH)",
+      "ok": true,
+      "detail": "{}"
+    }
+  ]
+}

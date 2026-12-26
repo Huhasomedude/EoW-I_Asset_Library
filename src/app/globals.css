@@ -1,14 +1,1 @@
 @import "tailwindcss";
-
-.prose-eow { font-size: 0.925rem; line-height: 1.65; }
-.prose-eow > * + * { margin-top: 0.85rem; }
-.prose-eow h1 { font-size: 1.6rem; font-weight: 600; color: #f5f5f4; }
-.prose-eow h2 { font-size: 1.2rem; font-weight: 600; color: #f5f5f4; margin-top: 1.8rem; }
-.prose-eow h3 { font-weight: 600; color: #c49a58; }
-.prose-eow ul { list-style: disc; padding-left: 1.25rem; }
-.prose-eow ol { list-style: decimal; padding-left: 1.25rem; }
-.prose-eow code { font-family: ui-monospace, monospace; font-size: 0.85em; color: #e7c891; }
-.prose-eow pre { background: #0d0e0f; padding: 0.75rem; border-radius: 0.4rem; overflow-x: auto; }
-.prose-eow table { border-collapse: collapse; width: 100%; }
-.prose-eow th, .prose-eow td { border: 1px solid #33302d; padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; }
-.prose-eow strong { color: #f5f5f4; }

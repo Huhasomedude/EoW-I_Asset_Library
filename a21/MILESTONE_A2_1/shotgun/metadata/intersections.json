@@ -1,0 +1,8 @@
+{
+  "intendedFits": {
+    "pump>receiver": 50,
+    "pump>tube": 512,
+    "trigger>receiver": 24
+  },
+  "unexpected": {}
+}
