@@ -1,0 +1,610 @@
+{
+ "milestone": "A3.0",
+ "author": "Comrade Art",
+ "status": "awaiting-review",
+ "babylon": "9.40.0",
+ "fileCount": 150,
+ "note": "manifest.json is not listed inside itself.",
+ "files": [
+  {
+   "path": "ART_NOTES.md",
+   "bytes": 1785
+  },
+  {
+   "path": "BUILD.md",
+   "bytes": 651
+  },
+  {
+   "path": "INTEGRATION.md",
+   "bytes": 2659
+  },
+  {
+   "path": "README.md",
+   "bytes": 1749
+  },
+  {
+   "path": "collision/approach.json",
+   "bytes": 74303
+  },
+  {
+   "path": "collision/downtown.json",
+   "bytes": 74058
+  },
+  {
+   "path": "collision/lizard_hill.json",
+   "bytes": 47638
+  },
+  {
+   "path": "collision/mine.json",
+   "bytes": 3457
+  },
+  {
+   "path": "collision/power_plant.json",
+   "bytes": 253699
+  },
+  {
+   "path": "collision/residential.json",
+   "bytes": 110028
+  },
+  {
+   "path": "collision/secret_hatch.json",
+   "bytes": 170
+  },
+  {
+   "path": "collision/terrain_heightfield.json",
+   "bytes": 184
+  },
+  {
+   "path": "collision/terrain_heightfield.r32",
+   "bytes": 633264
+  },
+  {
+   "path": "exports/kit/billboard.glb",
+   "bytes": 50092
+  },
+  {
+   "path": "exports/kit/boiler-drum.glb",
+   "bytes": 251400
+  },
+  {
+   "path": "exports/kit/boulder.glb",
+   "bytes": 55708
+  },
+  {
+   "path": "exports/kit/catwalk.glb",
+   "bytes": 194568
+  },
+  {
+   "path": "exports/kit/chainlink-4m.glb",
+   "bytes": 52672
+  },
+  {
+   "path": "exports/kit/church.glb",
+   "bytes": 388356
+  },
+  {
+   "path": "exports/kit/clinic.glb",
+   "bytes": 282924
+  },
+  {
+   "path": "exports/kit/conveyor.glb",
+   "bytes": 188656
+  },
+  {
+   "path": "exports/kit/cottonwood.glb",
+   "bytes": 134316
+  },
+  {
+   "path": "exports/kit/courthouse.glb",
+   "bytes": 671616
+  },
+  {
+   "path": "exports/kit/cyclone.glb",
+   "bytes": 324712
+  },
+  {
+   "path": "exports/kit/generator-set.glb",
+   "bytes": 168244
+  },
+  {
+   "path": "exports/kit/grass-tuft.glb",
+   "bytes": 70444
+  },
+  {
+   "path": "exports/kit/guardrail.glb",
+   "bytes": 46344
+  },
+  {
+   "path": "exports/kit/hopper-car.glb",
+   "bytes": 257008
+  },
+  {
+   "path": "exports/kit/house-gable.glb",
+   "bytes": 316444
+  },
+  {
+   "path": "exports/kit/house-hip.glb",
+   "bytes": 316300
+  },
+  {
+   "path": "exports/kit/house-mobile.glb",
+   "bytes": 215304
+  },
+  {
+   "path": "exports/kit/industrial-gate.glb",
+   "bytes": 125540
+  },
+  {
+   "path": "exports/kit/juniper.glb",
+   "bytes": 120340
+  },
+  {
+   "path": "exports/kit/lamp-post.glb",
+   "bytes": 49672
+  },
+  {
+   "path": "exports/kit/loading-hopper.glb",
+   "bytes": 319160
+  },
+  {
+   "path": "exports/kit/pickup.glb",
+   "bytes": 68532
+  },
+  {
+   "path": "exports/kit/pipe-rack.glb",
+   "bytes": 69400
+  },
+  {
+   "path": "exports/kit/propane-tank.glb",
+   "bytes": 70136
+  },
+  {
+   "path": "exports/kit/radio-tower.glb",
+   "bytes": 147676
+  },
+  {
+   "path": "exports/kit/rail-track.glb",
+   "bytes": 309200
+  },
+  {
+   "path": "exports/kit/road-sign.glb",
+   "bytes": 90264
+  },
+  {
+   "path": "exports/kit/rr-crossing.glb",
+   "bytes": 136360
+  },
+  {
+   "path": "exports/kit/scrub.glb",
+   "bytes": 71992
+  },
+  {
+   "path": "exports/kit/sheave-wheel.glb",
+   "bytes": 81640
+  },
+  {
+   "path": "exports/kit/shed.glb",
+   "bytes": 162664
+  },
+  {
+   "path": "exports/kit/smokestack.glb",
+   "bytes": 631196
+  },
+  {
+   "path": "exports/kit/spruce.glb",
+   "bytes": 125216
+  },
+  {
+   "path": "exports/kit/stair-tower.glb",
+   "bytes": 325088
+  },
+  {
+   "path": "exports/kit/storefront-brick.glb",
+   "bytes": 447520
+  },
+  {
+   "path": "exports/kit/storefront-stone.glb",
+   "bytes": 447688
+  },
+  {
+   "path": "exports/kit/streetlight.glb",
+   "bytes": 48448
+  },
+  {
+   "path": "exports/kit/traffic-signal.glb",
+   "bytes": 55200
+  },
+  {
+   "path": "exports/kit/transformer.glb",
+   "bytes": 153636
+  },
+  {
+   "path": "exports/kit/utility-pole.glb",
+   "bytes": 115760
+  },
+  {
+   "path": "exports/kit/warehouse.glb",
+   "bytes": 295188
+  },
+  {
+   "path": "exports/kit/wood-fence.glb",
+   "bytes": 63776
+  },
+  {
+   "path": "exports/zones/approach.glb",
+   "bytes": 14587404
+  },
+  {
+   "path": "exports/zones/downtown.glb",
+   "bytes": 13303420
+  },
+  {
+   "path": "exports/zones/lizard_hill.glb",
+   "bytes": 5591152
+  },
+  {
+   "path": "exports/zones/mine.glb",
+   "bytes": 692356
+  },
+  {
+   "path": "exports/zones/power_plant.glb",
+   "bytes": 6083360
+  },
+  {
+   "path": "exports/zones/residential.glb",
+   "bytes": 18777504
+  },
+  {
+   "path": "exports/zones/secret_hatch.glb",
+   "bytes": 185784
+  },
+  {
+   "path": "exports/zones/skyline_proxy.glb",
+   "bytes": 95516
+  },
+  {
+   "path": "exports/zones/terrain.glb",
+   "bytes": 13105728
+  },
+  {
+   "path": "exports/zones/vista_spanish_peaks.glb",
+   "bytes": 1381584
+  },
+  {
+   "path": "metadata/gameplay_markers.json",
+   "bytes": 555
+  },
+  {
+   "path": "metadata/kit.json",
+   "bytes": 62823
+  },
+  {
+   "path": "metadata/layout.json",
+   "bytes": 13255
+  },
+  {
+   "path": "metadata/materials.json",
+   "bytes": 2941
+  },
+  {
+   "path": "metadata/validation.json",
+   "bytes": 4613
+  },
+  {
+   "path": "metadata/zones.json",
+   "bytes": 4207
+  },
+  {
+   "path": "previews/approach.jpg",
+   "bytes": 85665
+  },
+  {
+   "path": "previews/climb_roofs.jpg",
+   "bytes": 67538
+  },
+  {
+   "path": "previews/courthouse.jpg",
+   "bytes": 79012
+  },
+  {
+   "path": "previews/downtown_aerial.jpg",
+   "bytes": 96271
+  },
+  {
+   "path": "previews/lizard_vista.jpg",
+   "bytes": 64760
+  },
+  {
+   "path": "previews/main_crossing.jpg",
+   "bytes": 77105
+  },
+  {
+   "path": "previews/mine.jpg",
+   "bytes": 53800
+  },
+  {
+   "path": "previews/plant_dusk.jpg",
+   "bytes": 43380
+  },
+  {
+   "path": "previews/plant_hero.jpg",
+   "bytes": 55048
+  },
+  {
+   "path": "previews/residential.jpg",
+   "bytes": 72704
+  },
+  {
+   "path": "previews/route_aerial.jpg",
+   "bytes": 74824
+  },
+  {
+   "path": "previews/secret_cage.jpg",
+   "bytes": 36780
+  },
+  {
+   "path": "previews/ui_asset_workshop.jpg",
+   "bytes": 53953
+  },
+  {
+   "path": "previews/ui_loading_template_europa.jpg",
+   "bytes": 48571
+  },
+  {
+   "path": "previews/ui_loading_walsenburg.jpg",
+   "bytes": 53251
+  },
+  {
+   "path": "previews/ui_logo_reveal.jpg",
+   "bytes": 69221
+  },
+  {
+   "path": "previews/ui_main_menu.jpg",
+   "bytes": 51720
+  },
+  {
+   "path": "previews/widow_crown.jpg",
+   "bytes": 70314
+  },
+  {
+   "path": "source/index.html",
+   "bytes": 340
+  },
+  {
+   "path": "source/package.json",
+   "bytes": 820
+  },
+  {
+   "path": "source/scripts/build-assets.ts",
+   "bytes": 1960
+  },
+  {
+   "path": "source/scripts/climb-test.ts",
+   "bytes": 3961
+  },
+  {
+   "path": "source/scripts/render.mjs",
+   "bytes": 1602
+  },
+  {
+   "path": "source/scripts/validate-glb.mjs",
+   "bytes": 2411
+  },
+  {
+   "path": "source/src/App.tsx",
+   "bytes": 1192
+  },
+  {
+   "path": "source/src/eow/export/gltf.ts",
+   "bytes": 6096
+  },
+  {
+   "path": "source/src/eow/export/pack.ts",
+   "bytes": 5895
+  },
+  {
+   "path": "source/src/eow/kit/buildings.ts",
+   "bytes": 15395
+  },
+  {
+   "path": "source/src/eow/kit/geo.ts",
+   "bytes": 10889
+  },
+  {
+   "path": "source/src/eow/kit/industrial.ts",
+   "bytes": 12723
+  },
+  {
+   "path": "source/src/eow/kit/props.ts",
+   "bytes": 14772
+  },
+  {
+   "path": "source/src/eow/kit/registry.ts",
+   "bytes": 6290
+  },
+  {
+   "path": "source/src/eow/kit/textures.ts",
+   "bytes": 9180
+  },
+  {
+   "path": "source/src/eow/ui/DeliveryView.tsx",
+   "bytes": 4245
+  },
+  {
+   "path": "source/src/eow/ui/ExploreView.tsx",
+   "bytes": 6449
+  },
+  {
+   "path": "source/src/eow/ui/Intro.tsx",
+   "bytes": 10221
+  },
+  {
+   "path": "source/src/eow/ui/KitView.tsx",
+   "bytes": 6083
+  },
+  {
+   "path": "source/src/eow/ui/LoadingView.tsx",
+   "bytes": 5275
+  },
+  {
+   "path": "source/src/eow/ui/Menu.tsx",
+   "bytes": 3886
+  },
+  {
+   "path": "source/src/eow/ui/assets.ts",
+   "bytes": 357
+  },
+  {
+   "path": "source/src/eow/ui/audio.ts",
+   "bytes": 2071
+  },
+  {
+   "path": "source/src/eow/ui/emblemSvg.ts",
+   "bytes": 2070
+  },
+  {
+   "path": "source/src/eow/ui/loadingData.ts",
+   "bytes": 2021
+  },
+  {
+   "path": "source/src/eow/view/ShotView.tsx",
+   "bytes": 906
+  },
+  {
+   "path": "source/src/eow/view/game.ts",
+   "bytes": 10453
+  },
+  {
+   "path": "source/src/eow/view/scene.ts",
+   "bytes": 11525
+  },
+  {
+   "path": "source/src/eow/view/walk.ts",
+   "bytes": 4220
+  },
+  {
+   "path": "source/src/eow/world/index.ts",
+   "bytes": 984
+  },
+  {
+   "path": "source/src/eow/world/layout.ts",
+   "bytes": 8413
+  },
+  {
+   "path": "source/src/eow/world/plant.ts",
+   "bytes": 25421
+  },
+  {
+   "path": "source/src/eow/world/shots.ts",
+   "bytes": 5829
+  },
+  {
+   "path": "source/src/eow/world/town.ts",
+   "bytes": 22757
+  },
+  {
+   "path": "source/src/eow/world/vista.ts",
+   "bytes": 2025
+  },
+  {
+   "path": "source/src/index.css",
+   "bytes": 3137
+  },
+  {
+   "path": "source/src/main.tsx",
+   "bytes": 230
+  },
+  {
+   "path": "source/src/utils/cn.ts",
+   "bytes": 169
+  },
+  {
+   "path": "source/src/vite-env.d.ts",
+   "bytes": 38
+  },
+  {
+   "path": "source/tsconfig.json",
+   "bytes": 681
+  },
+  {
+   "path": "source/vite.config.ts",
+   "bytes": 538
+  },
+  {
+   "path": "textures/T_Env_ashlar.png",
+   "bytes": 70300
+  },
+  {
+   "path": "textures/T_Env_asphalt.png",
+   "bytes": 66448
+  },
+  {
+   "path": "textures/T_Env_brick.png",
+   "bytes": 67790
+  },
+  {
+   "path": "textures/T_Env_brushed.png",
+   "bytes": 40613
+  },
+  {
+   "path": "textures/T_Env_chainlink.png",
+   "bytes": 2276
+  },
+  {
+   "path": "textures/T_Env_concrete.png",
+   "bytes": 60111
+  },
+  {
+   "path": "textures/T_Env_corrugated.png",
+   "bytes": 114120
+  },
+  {
+   "path": "textures/T_Env_glass.png",
+   "bytes": 11474
+  },
+  {
+   "path": "textures/T_Env_gravel.png",
+   "bytes": 74238
+  },
+  {
+   "path": "textures/T_Env_leaves.png",
+   "bytes": 67621
+  },
+  {
+   "path": "textures/T_Env_noise.png",
+   "bytes": 55376
+  },
+  {
+   "path": "textures/T_Env_planks.png",
+   "bytes": 43335
+  },
+  {
+   "path": "textures/T_Env_rock.png",
+   "bytes": 50663
+  },
+  {
+   "path": "textures/T_Env_rust.png",
+   "bytes": 129751
+  },
+  {
+   "path": "textures/T_Env_shingle.png",
+   "bytes": 52215
+  },
+  {
+   "path": "textures/T_Env_siding.png",
+   "bytes": 28761
+  },
+  {
+   "path": "textures/T_Env_stripe.png",
+   "bytes": 2335
+  },
+  {
+   "path": "ui/emblem.svg",
+   "bytes": 4312
+  },
+  {
+   "path": "ui/loading_screens.json",
+   "bytes": 1688
+  }
+ ]
+}

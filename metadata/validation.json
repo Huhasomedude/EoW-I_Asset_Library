@@ -1,0 +1,272 @@
+{
+ "babylon": "9.40.0",
+ "checked": 53,
+ "failed": 0,
+ "report": [
+  {
+   "file": "exports/kit/storefront-brick.glb",
+   "triangles": 2402,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/storefront-stone.glb",
+   "triangles": 2359,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/house-gable.glb",
+   "triangles": 646,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/house-hip.glb",
+   "triangles": 644,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/house-mobile.glb",
+   "triangles": 346,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/shed.glb",
+   "triangles": 34,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/courthouse.glb",
+   "triangles": 5612,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/church.glb",
+   "triangles": 2113,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/warehouse.glb",
+   "triangles": 108,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/clinic.glb",
+   "triangles": 778,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/utility-pole.glb",
+   "triangles": 280,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/streetlight.glb",
+   "triangles": 80,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/lamp-post.glb",
+   "triangles": 112,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/traffic-signal.glb",
+   "triangles": 164,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/road-sign.glb",
+   "triangles": 36,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/billboard.glb",
+   "triangles": 60,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/pickup.glb",
+   "triangles": 168,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/radio-tower.glb",
+   "triangles": 1500,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/rr-crossing.glb",
+   "triangles": 460,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/rail-track.glb",
+   "triangles": 236,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/hopper-car.glb",
+   "triangles": 468,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/chainlink-4m.glb",
+   "triangles": 110,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/industrial-gate.glb",
+   "triangles": 220,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/wood-fence.glb",
+   "triangles": 276,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/guardrail.glb",
+   "triangles": 60,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/cottonwood.glb",
+   "triangles": 250,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/spruce.glb",
+   "triangles": 204,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/juniper.glb",
+   "triangles": 76,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/scrub.glb",
+   "triangles": 28,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/grass-tuft.glb",
+   "triangles": 12,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/boulder.glb",
+   "triangles": 35,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/stair-tower.glb",
+   "triangles": 2296,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/catwalk.glb",
+   "triangles": 300,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/conveyor.glb",
+   "triangles": 456,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/smokestack.glb",
+   "triangles": 3660,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/cyclone.glb",
+   "triangles": 568,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/pipe-rack.glb",
+   "triangles": 384,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/loading-hopper.glb",
+   "triangles": 402,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/generator-set.glb",
+   "triangles": 932,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/transformer.glb",
+   "triangles": 792,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/boiler-drum.glb",
+   "triangles": 248,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/sheave-wheel.glb",
+   "triangles": 588,
+   "ok": true
+  },
+  {
+   "file": "exports/kit/propane-tank.glb",
+   "triangles": 108,
+   "ok": true
+  },
+  {
+   "file": "exports/zones/terrain.glb",
+   "triangles": 200000,
+   "ok": true
+  },
+  {
+   "file": "exports/zones/approach.glb",
+   "triangles": 180944,
+   "ok": true
+  },
+  {
+   "file": "exports/zones/downtown.glb",
+   "triangles": 181140,
+   "ok": true
+  },
+  {
+   "file": "exports/zones/residential.glb",
+   "triangles": 254658,
+   "ok": true
+  },
+  {
+   "file": "exports/zones/lizard_hill.glb",
+   "triangles": 61966,
+   "ok": true
+  },
+  {
+   "file": "exports/zones/power_plant.glb",
+   "triangles": 83654,
+   "ok": true
+  },
+  {
+   "file": "exports/zones/secret_hatch.glb",
+   "triangles": 168,
+   "ok": true
+  },
+  {
+   "file": "exports/zones/mine.glb",
+   "triangles": 4732,
+   "ok": true
+  },
+  {
+   "file": "exports/zones/skyline_proxy.glb",
+   "triangles": 792,
+   "ok": true
+  },
+  {
+   "file": "exports/zones/vista_spanish_peaks.glb",
+   "triangles": 15082,
+   "ok": true
+  }
+ ]
+}

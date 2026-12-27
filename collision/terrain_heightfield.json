@@ -1,0 +1,11 @@
+{
+ "file": "terrain_heightfield.r32",
+ "format": "float32 little-endian, row-major, x fastest",
+ "origin": {
+  "x": -1100,
+  "z": -700
+ },
+ "step_m": 4,
+ "columns": 501,
+ "rows": 316
+}

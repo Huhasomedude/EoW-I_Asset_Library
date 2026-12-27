@@ -1,0 +1,34 @@
+@import '@fontsource/big-shoulders-display/latin-800.css';
+@import '@fontsource/big-shoulders-display/latin-600.css';
+@import '@fontsource/share-tech-mono/latin-400.css';
+@import "tailwindcss";
+
+html, body, #root { height: 100%; margin: 0; background: #0b0908; }
+body { font-family: system-ui, sans-serif; }
+.eow-display { font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; text-transform: uppercase; }
+.eow-mono { font-family: 'Share Tech Mono', ui-monospace, monospace; }
+
+.title-metal { background: linear-gradient(180deg, #fffaf0 0%, #d9d0c2 45%, #8d8175 52%, #efe6d6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 3px 0 #2b1c10) drop-shadow(0 8px 14px #000c); }
+.title-amber { -webkit-text-fill-color: #f0a62e; }
+
+.btn-plate { font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: #fff3da; padding: .5rem 1.6rem; cursor: pointer; border: 2px solid #c39452; background: linear-gradient(180deg, #4a3b2c, #1d1713); box-shadow: inset 0 1px 0 #ffe2a855, 0 4px 0 #0009; clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px); }
+.btn-plate:hover, .btn-plate:focus-visible { background: linear-gradient(180deg, #7a5a2e, #2a1d12); outline: none; }
+
+.menu-plate { --tone: #c39452; display: flex; align-items: center; gap: .8rem; text-align: left; cursor: pointer; padding: .5rem .8rem; background: linear-gradient(180deg, #2b2623ee, #151210ee); border: 1px solid #4d433a; border-left: 5px solid var(--tone); clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%); transition: transform .14s cubic-bezier(.3,1.8,.5,1), background .14s; }
+.menu-plate.cyan { --tone: #54e7f5; }
+.menu-plate.amber { --tone: #f0a62e; }
+.menu-plate.on { transform: translateX(14px); background: linear-gradient(180deg, #4a3b2c, #1f1913); border-color: var(--tone); outline: none; }
+.rivet { width: 9px; height: 9px; border-radius: 99px; background: radial-gradient(circle at 30% 30%, #f3d9a6, #5a4023); box-shadow: 0 0 0 2px #0008; flex: none; }
+.menu-plate.on .rivet { background: var(--tone); box-shadow: 0 0 10px var(--tone); }
+.piston { width: 8px; height: 6px; background: linear-gradient(180deg, #ddd, #666); transition: width .18s cubic-bezier(.3,2,.5,1); border-right: 5px solid var(--tone); box-sizing: content-box; }
+.menu-plate.on .piston { width: 34px; }
+
+.chip { font-family: 'Share Tech Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: .12em; padding: .3rem .65rem; border: 1px solid #8a6a42; background: #0d0b0ad9; color: #e7ddcc; cursor: pointer; }
+.chip:hover { border-color: #f0a62e; }
+.chip.on { background: #f0a62e; border-color: #f0a62e; color: #1b120a; }
+
+.spin-slow svg { animation: spin 60s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.kenburns { animation: ken 18s ease-out both; }
+@keyframes ken { from { transform: scale(1.12); } to { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .spin-slow svg, .kenburns { animation: none; } }

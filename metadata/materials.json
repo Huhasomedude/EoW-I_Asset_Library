@@ -1,0 +1,269 @@
+{
+ "brick": {
+  "texture": "brick",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.9
+ },
+ "siding": {
+  "texture": "siding",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.9
+ },
+ "stucco": {
+  "texture": "noise",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.9
+ },
+ "sandstone": {
+  "texture": "ashlar",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.9
+ },
+ "roof": {
+  "texture": "shingle",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.95,
+  "doubleSided": true
+ },
+ "asphalt": {
+  "texture": "asphalt",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.95
+ },
+ "concrete": {
+  "texture": "concrete",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.9
+ },
+ "gravel": {
+  "texture": "gravel",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.9
+ },
+ "ground": {
+  "texture": "gravel",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 1
+ },
+ "corrugated": {
+  "texture": "corrugated",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0.35,
+  "roughness": 0.65
+ },
+ "rust": {
+  "texture": "rust",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0.45,
+  "roughness": 0.7
+ },
+ "steel": {
+  "texture": "brushed",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0.55,
+  "roughness": 0.55
+ },
+ "paint": {
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0.1,
+  "roughness": 0.6
+ },
+ "glass": {
+  "texture": "glass",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0.6,
+  "roughness": 0.18
+ },
+ "wood": {
+  "texture": "planks",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.9
+ },
+ "chainlink": {
+  "texture": "chainlink",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0.6,
+  "roughness": 0.5,
+  "cutout": true,
+  "doubleSided": true
+ },
+ "foliage": {
+  "texture": "leaves",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 1
+ },
+ "rock": {
+  "texture": "rock",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 1
+ },
+ "stripe": {
+  "texture": "stripe",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.7
+ },
+ "haze": {
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 1
+ },
+ "coal": {
+  "texture": "rock",
+  "color": [
+   0.16,
+   0.15,
+   0.16
+  ],
+  "metallic": 0.2,
+  "roughness": 0.55
+ },
+ "glowAmber": {
+  "color": [
+   1,
+   0.66,
+   0.2
+  ],
+  "metallic": 0,
+  "roughness": 0.5,
+  "emissive": [
+   1,
+   0.58,
+   0.12
+  ]
+ },
+ "glowCyan": {
+  "color": [
+   0.3,
+   0.95,
+   1
+  ],
+  "metallic": 0,
+  "roughness": 0.5,
+  "emissive": [
+   0.15,
+   0.85,
+   0.95
+  ]
+ },
+ "glowRed": {
+  "color": [
+   1,
+   0.15,
+   0.1
+  ],
+  "metallic": 0,
+  "roughness": 0.5,
+  "emissive": [
+   0.9,
+   0.06,
+   0.03
+  ]
+ },
+ "crystal": {
+  "color": [
+   0.55,
+   0.4,
+   1
+  ],
+  "metallic": 0.2,
+  "roughness": 0.2,
+  "emissive": [
+   0.28,
+   0.18,
+   0.75
+  ]
+ }
+}

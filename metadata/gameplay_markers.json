@@ -1,0 +1,36 @@
+{
+ "secretElevator": {
+  "note": "Art only. Comrade Game owns behaviour.",
+  "valve_interact": [
+   -816.651,
+   140,
+   -360.157
+  ],
+  "hatch_node": "secret_hatch.glb: translate +3 m in Y to open and remove its collision",
+  "cage_floor": [
+   -816.128,
+   140,
+   -350.171
+  ],
+  "shaft_bottom": [
+   -816.128,
+   -120,
+   -350.171
+  ],
+  "rideSeconds_suggested": 13,
+  "drop_m": 260
+ },
+ "smokeEmitters": [
+  [
+   -770.006,
+   156,
+   -466.38
+  ],
+  [
+   -806.72,
+   140,
+   -466.151
+  ]
+ ],
+ "noSmoke": "No. 7 never smokes. That is the first clue."
+}

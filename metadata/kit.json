@@ -1,0 +1,3936 @@
+[
+ {
+  "id": "storefront-brick",
+  "name": "Historic storefront, brick",
+  "category": "architecture",
+  "file": "exports/kit/storefront-brick.glb",
+  "note": "Parametric width, floors, parapet, awning, accent.",
+  "dimensions_m": {
+   "x": 10.45,
+   "y": 9.57,
+   "z": 13.63
+  },
+  "triangles": 2402,
+  "materials": [
+   "brick",
+   "roof",
+   "wood",
+   "glass",
+   "paint",
+   "concrete",
+   "steel"
+  ],
+  "collisionAdvice": "One box for the block. Recessed door is decorative.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "storefront-brick storefront 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0.15
+    },
+    "size": {
+     "x": 10,
+     "y": 8.5,
+     "z": 11.7
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "storefront-stone",
+  "name": "Historic storefront, sandstone",
+  "category": "architecture",
+  "file": "exports/kit/storefront-stone.glb",
+  "note": "Arched upper windows.",
+  "dimensions_m": {
+   "x": 9.45,
+   "y": 9.633,
+   "z": 13.63
+  },
+  "triangles": 2359,
+  "materials": [
+   "sandstone",
+   "roof",
+   "wood",
+   "glass",
+   "paint",
+   "concrete",
+   "steel"
+  ],
+  "collisionAdvice": "One box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "storefront-stone storefront 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0.15
+    },
+    "size": {
+     "x": 9,
+     "y": 8.5,
+     "z": 11.7
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "house-gable",
+  "name": "House, gable with porch",
+  "category": "architecture",
+  "file": "exports/kit/house-gable.glb",
+  "note": "Siding tinted by vertex colour.",
+  "dimensions_m": {
+   "x": 10.018,
+   "y": 5.7,
+   "z": 9.69
+  },
+  "triangles": 646,
+  "materials": [
+   "concrete",
+   "siding",
+   "roof",
+   "brick",
+   "paint",
+   "wood",
+   "glass"
+  ],
+  "collisionAdvice": "House box plus 0.32 m porch step (walkable).",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "house-gable house 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0.35,
+     "z": 0
+    },
+    "size": {
+     "x": 9.318,
+     "y": 2.75,
+     "z": 6.94
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "house-gable porch 1",
+    "material": "concrete",
+    "position": {
+     "x": -0.671,
+     "y": 0,
+     "z": -4.57
+    },
+    "size": {
+     "x": 5.777,
+     "y": 0.32,
+     "z": 2
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "house-hip",
+  "name": "House, hip roof",
+  "category": "architecture",
+  "file": "exports/kit/house-hip.glb",
+  "note": "Detached single storey.",
+  "dimensions_m": {
+   "x": 9.776,
+   "y": 5.4,
+   "z": 9.851
+  },
+  "triangles": 644,
+  "materials": [
+   "concrete",
+   "siding",
+   "roof",
+   "brick",
+   "paint",
+   "wood",
+   "glass"
+  ],
+  "collisionAdvice": "House box plus porch.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "house-hip house 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0.35,
+     "z": 0
+    },
+    "size": {
+     "x": 8.876,
+     "y": 2.75,
+     "z": 7.101
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "house-hip porch 1",
+    "material": "concrete",
+    "position": {
+     "x": -0.639,
+     "y": 0,
+     "z": -4.651
+    },
+    "size": {
+     "x": 5.503,
+     "y": 0.32,
+     "z": 2
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "house-mobile",
+  "name": "Manufactured home",
+  "category": "architecture",
+  "file": "exports/kit/house-mobile.glb",
+  "note": "US-160 approach lots.",
+  "dimensions_m": {
+   "x": 11.3,
+   "y": 2.9,
+   "z": 5
+  },
+  "triangles": 346,
+  "materials": [
+   "concrete",
+   "siding",
+   "steel",
+   "glass",
+   "paint",
+   "wood"
+  ],
+  "collisionAdvice": "One box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "house-mobile house 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0.35,
+     "z": 0
+    },
+    "size": {
+     "x": 11,
+     "y": 2.35,
+     "z": 4.2
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "shed",
+  "name": "Corrugated shed",
+  "category": "architecture",
+  "file": "exports/kit/shed.glb",
+  "note": "Back lots.",
+  "dimensions_m": {
+   "x": 4.3,
+   "y": 3.1,
+   "z": 3.9
+  },
+  "triangles": 34,
+  "materials": [
+   "corrugated",
+   "wood"
+  ],
+  "collisionAdvice": "One box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "shed shed 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 3.6,
+     "y": 2.4,
+     "z": 3
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "courthouse",
+  "name": "County courthouse (landmark)",
+  "category": "architecture",
+  "file": "exports/kit/courthouse.glb",
+  "note": "Sandstone, corner clock tower.",
+  "dimensions_m": {
+   "x": 22,
+   "y": 22.8,
+   "z": 20.85
+  },
+  "triangles": 5612,
+  "materials": [
+   "sandstone",
+   "concrete",
+   "roof",
+   "glass",
+   "paint",
+   "wood",
+   "steel"
+  ],
+  "collisionAdvice": "Plinth, body, tower, 5 steps.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "courthouse courthouse plinth 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 22,
+     "y": 1.4,
+     "z": 16
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "courthouse courthouse 1",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 1.4,
+     "z": 0
+    },
+    "size": {
+     "x": 21,
+     "y": 8,
+     "z": 15
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "courthouse courthouse tower 2",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": -8.2
+    },
+    "size": {
+     "x": 6.4,
+     "y": 15.5,
+     "z": 4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "courthouse courthouse steps 3",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0.8,
+     "z": -10.8
+    },
+    "size": {
+     "x": 4.6,
+     "y": 0.2,
+     "z": 0.5
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "courthouse courthouse steps 4",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0.6,
+     "z": -11.25
+    },
+    "size": {
+     "x": 4.6,
+     "y": 0.2,
+     "z": 0.5
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "courthouse courthouse steps 5",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0.4,
+     "z": -11.7
+    },
+    "size": {
+     "x": 4.6,
+     "y": 0.2,
+     "z": 0.5
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "courthouse courthouse steps 6",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0.2,
+     "z": -12.15
+    },
+    "size": {
+     "x": 4.6,
+     "y": 0.2,
+     "z": 0.5
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "courthouse courthouse steps 7",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": -12.6
+    },
+    "size": {
+     "x": 4.6,
+     "y": 0.2,
+     "z": 0.5
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "church",
+  "name": "Brick church (landmark)",
+  "category": "architecture",
+  "file": "exports/kit/church.glb",
+  "note": "Kansas Ave at W 2nd.",
+  "dimensions_m": {
+   "x": 12.25,
+   "y": 12.9,
+   "z": 20.8
+  },
+  "triangles": 2113,
+  "materials": [
+   "brick",
+   "roof",
+   "concrete",
+   "glass",
+   "paint",
+   "wood"
+  ],
+  "collisionAdvice": "Nave, porch, buttresses.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "church church 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 11,
+     "y": 7.2,
+     "z": 18
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "church buttress 1",
+    "material": "concrete",
+    "position": {
+     "x": -5.75,
+     "y": 0,
+     "z": -4
+    },
+    "size": {
+     "x": 0.6,
+     "y": 5.4,
+     "z": 0.8
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "church buttress 2",
+    "material": "concrete",
+    "position": {
+     "x": 5.75,
+     "y": 0,
+     "z": -4
+    },
+    "size": {
+     "x": 0.6,
+     "y": 5.4,
+     "z": 0.8
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "church buttress 3",
+    "material": "concrete",
+    "position": {
+     "x": -5.75,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.6,
+     "y": 5.4,
+     "z": 0.8
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "church buttress 4",
+    "material": "concrete",
+    "position": {
+     "x": 5.75,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.6,
+     "y": 5.4,
+     "z": 0.8
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "church buttress 5",
+    "material": "concrete",
+    "position": {
+     "x": -5.75,
+     "y": 0,
+     "z": 4
+    },
+    "size": {
+     "x": 0.6,
+     "y": 5.4,
+     "z": 0.8
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "church buttress 6",
+    "material": "concrete",
+    "position": {
+     "x": 5.75,
+     "y": 0,
+     "z": 4
+    },
+    "size": {
+     "x": 0.6,
+     "y": 5.4,
+     "z": 0.8
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "church buttress 7",
+    "material": "concrete",
+    "position": {
+     "x": -5.75,
+     "y": 0,
+     "z": 8
+    },
+    "size": {
+     "x": 0.6,
+     "y": 5.4,
+     "z": 0.8
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "church buttress 8",
+    "material": "concrete",
+    "position": {
+     "x": 5.75,
+     "y": 0,
+     "z": 8
+    },
+    "size": {
+     "x": 0.6,
+     "y": 5.4,
+     "z": 0.8
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "church church porch 9",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": -9.9
+    },
+    "size": {
+     "x": 6,
+     "y": 8,
+     "z": 1.8
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "warehouse",
+  "name": "Brick warehouse",
+  "category": "architecture",
+  "file": "exports/kit/warehouse.glb",
+  "note": "101 W 2nd St character.",
+  "dimensions_m": {
+   "x": 22.2,
+   "y": 6.5,
+   "z": 9.3
+  },
+  "triangles": 108,
+  "materials": [
+   "brick",
+   "concrete",
+   "corrugated",
+   "steel"
+  ],
+  "collisionAdvice": "One box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "warehouse warehouse 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 22,
+     "y": 5.2,
+     "z": 9
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "clinic",
+  "name": "Civic block with sign parapet",
+  "category": "architecture",
+  "file": "exports/kit/clinic.glb",
+  "note": "210 Main St character.",
+  "dimensions_m": {
+   "x": 20.4,
+   "y": 5.5,
+   "z": 13.25
+  },
+  "triangles": 778,
+  "materials": [
+   "stucco",
+   "paint",
+   "wood",
+   "glass",
+   "concrete",
+   "roof"
+  ],
+  "collisionAdvice": "One box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "clinic clinic 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 20,
+     "y": 3.9,
+     "z": 10
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "utility-pole",
+  "name": "Utility pole with transformer",
+  "category": "street",
+  "file": "exports/kit/utility-pole.glb",
+  "note": "Cables are a separate helper (cable).",
+  "dimensions_m": {
+   "x": 2.6,
+   "y": 11,
+   "z": 0.591
+  },
+  "triangles": 280,
+  "materials": [
+   "wood",
+   "glass",
+   "steel"
+  ],
+  "collisionAdvice": "0.4 m square post.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "utility-pole pole 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.4,
+     "y": 11,
+     "z": 0.4
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "streetlight",
+  "name": "Cobra-head streetlight",
+  "category": "street",
+  "file": "exports/kit/streetlight.glb",
+  "note": "Emissive lens.",
+  "dimensions_m": {
+   "x": 0.38,
+   "y": 7.55,
+   "z": 2.558
+  },
+  "triangles": 80,
+  "materials": [
+   "steel",
+   "glowAmber"
+  ],
+  "collisionAdvice": "Post only.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "streetlight streetlight 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.32,
+     "y": 7,
+     "z": 0.32
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "lamp-post",
+  "name": "Downtown lamp post",
+  "category": "street",
+  "file": "exports/kit/lamp-post.glb",
+  "note": "Emissive lantern.",
+  "dimensions_m": {
+   "x": 0.589,
+   "y": 4.45,
+   "z": 0.68
+  },
+  "triangles": 112,
+  "materials": [
+   "steel",
+   "glowAmber"
+  ],
+  "collisionAdvice": "None required.",
+  "collision": [],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "traffic-signal",
+  "name": "Mast-arm traffic signal",
+  "category": "street",
+  "file": "exports/kit/traffic-signal.glb",
+  "note": "Arm reaches +X.",
+  "dimensions_m": {
+   "x": 7.728,
+   "y": 6.6,
+   "z": 0.418
+  },
+  "triangles": 164,
+  "materials": [
+   "steel",
+   "paint",
+   "glowRed"
+  ],
+  "collisionAdvice": "Post only.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "traffic-signal signal 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.45,
+     "y": 6,
+     "z": 0.45
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "road-sign",
+  "name": "Red roadside sign",
+  "category": "street",
+  "file": "exports/kit/road-sign.glb",
+  "note": "300 Main St reference.",
+  "dimensions_m": {
+   "x": 4.2,
+   "y": 7.4,
+   "z": 0.56
+  },
+  "triangles": 36,
+  "materials": [
+   "wood",
+   "steel",
+   "paint"
+  ],
+  "collisionAdvice": "Post only.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "road-sign sign post 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.35,
+     "y": 6.2,
+     "z": 0.35
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "billboard",
+  "name": "Highway billboard",
+  "category": "street",
+  "file": "exports/kit/billboard.glb",
+  "note": "",
+  "dimensions_m": {
+   "x": 5.2,
+   "y": 4.1,
+   "z": 0.345
+  },
+  "triangles": 60,
+  "materials": [
+   "wood",
+   "paint"
+  ],
+  "collisionAdvice": "Two posts.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "billboard billboard 0",
+    "material": "concrete",
+    "position": {
+     "x": -2,
+     "y": 0,
+     "z": 0.1
+    },
+    "size": {
+     "x": 0.25,
+     "y": 3.2,
+     "z": 0.25
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "billboard billboard 1",
+    "material": "concrete",
+    "position": {
+     "x": 2,
+     "y": 0,
+     "z": 0.1
+    },
+    "size": {
+     "x": 0.25,
+     "y": 3.2,
+     "z": 0.25
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "pickup",
+  "name": "Parked pickup",
+  "category": "street",
+  "file": "exports/kit/pickup.glb",
+  "note": "Low-detail set dressing.",
+  "dimensions_m": {
+   "x": 2.22,
+   "y": 1.91,
+   "z": 4.995
+  },
+  "triangles": 168,
+  "materials": [
+   "paint",
+   "glass",
+   "steel",
+   "glowRed"
+  ],
+  "collisionAdvice": "One box; good cover.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "pickup pickup 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0.45,
+     "z": 0
+    },
+    "size": {
+     "x": 1.95,
+     "y": 0.65,
+     "z": 4.9
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "radio-tower",
+  "name": "Lattice radio tower",
+  "category": "street",
+  "file": "exports/kit/radio-tower.glb",
+  "note": "Skyline marker on E 5th.",
+  "dimensions_m": {
+   "x": 4.56,
+   "y": 39.323,
+   "z": 4.56
+  },
+  "triangles": 1500,
+  "materials": [
+   "steel",
+   "glowRed",
+   "paint"
+  ],
+  "collisionAdvice": "Base box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "radio-tower tower 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 4.4,
+     "y": 8,
+     "z": 4.4
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "rr-crossing",
+  "name": "Railroad crossing with cantilever",
+  "category": "rail",
+  "file": "exports/kit/rr-crossing.glb",
+  "note": "Arm up or down (armDown).",
+  "dimensions_m": {
+   "x": 8.305,
+   "y": 8.209,
+   "z": 1.25
+  },
+  "triangles": 460,
+  "materials": [
+   "concrete",
+   "steel",
+   "paint",
+   "glowRed"
+  ],
+  "collisionAdvice": "Base and mast.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "rr-crossing rr base 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.9,
+     "y": 0.3,
+     "z": 0.9
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "rr-crossing rr mast 1",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.35,
+     "y": 4,
+     "z": 0.35
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "rail-track",
+  "name": "Rail track, 12 m",
+  "category": "rail",
+  "file": "exports/kit/rail-track.glb",
+  "note": "Ties, rail, ballast. Snap end to end.",
+  "dimensions_m": {
+   "x": 4.2,
+   "y": 0.415,
+   "z": 12
+  },
+  "triangles": 236,
+  "materials": [
+   "gravel",
+   "wood",
+   "rust",
+   "steel"
+  ],
+  "collisionAdvice": "None; walkable.",
+  "collision": [],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "hopper-car",
+  "name": "Coal hopper car",
+  "category": "rail",
+  "file": "exports/kit/hopper-car.glb",
+  "note": "Loaded.",
+  "dimensions_m": {
+   "x": 3.21,
+   "y": 3.99,
+   "z": 13
+  },
+  "triangles": 468,
+  "materials": [
+   "steel",
+   "rust",
+   "coal"
+  ],
+  "collisionAdvice": "Base and body boxes.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "hopper-car hopper 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 2.2,
+     "z": 0
+    },
+    "size": {
+     "x": 3.05,
+     "y": 1.8,
+     "z": 12.2
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "hopper-car hopper base 1",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 2.4,
+     "y": 2.2,
+     "z": 12.6
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "chainlink-4m",
+  "name": "Chain-link panel, 4 m",
+  "category": "fencing",
+  "file": "exports/kit/chainlink-4m.glb",
+  "note": "Alpha-tested mesh, barbed outrigger.",
+  "dimensions_m": {
+   "x": 4.078,
+   "y": 2.812,
+   "z": 0.361
+  },
+  "triangles": 110,
+  "materials": [
+   "chainlink",
+   "steel"
+  ],
+  "collisionAdvice": "Thin box 2.4 m high.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "chainlink-4m fence 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 4,
+     "y": 2.4,
+     "z": 0.12
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "industrial-gate",
+  "name": "Industrial swing gate",
+  "category": "fencing",
+  "file": "exports/kit/industrial-gate.glb",
+  "note": "0–1 open amount.",
+  "dimensions_m": {
+   "x": 9.5,
+   "y": 4.3,
+   "z": 2.674
+  },
+  "triangles": 220,
+  "materials": [
+   "concrete",
+   "glowAmber",
+   "chainlink",
+   "steel",
+   "stripe"
+  ],
+  "collisionAdvice": "Posts and leaves.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "industrial-gate gate post 0",
+    "material": "concrete",
+    "position": {
+     "x": -4.5,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.5,
+     "y": 4,
+     "z": 0.5
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "industrial-gate fence 1",
+    "material": "concrete",
+    "position": {
+     "x": -2.592,
+     "y": 0,
+     "z": 1.192
+    },
+    "size": {
+     "x": 4.3,
+     "y": 3,
+     "z": 0.12
+    },
+    "yaw": 328
+   },
+   {
+    "kind": "box",
+    "name": "industrial-gate gate post 2",
+    "material": "concrete",
+    "position": {
+     "x": 4.5,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.5,
+     "y": 4,
+     "z": 0.5
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "industrial-gate fence 3",
+    "material": "concrete",
+    "position": {
+     "x": 2.592,
+     "y": 0,
+     "z": 1.192
+    },
+    "size": {
+     "x": 4.3,
+     "y": 3,
+     "z": 0.12
+    },
+    "yaw": 32
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "wood-fence",
+  "name": "Plank fence, 5 m",
+  "category": "fencing",
+  "file": "exports/kit/wood-fence.glb",
+  "note": "W 2nd St yards.",
+  "dimensions_m": {
+   "x": 5,
+   "y": 1.629,
+   "z": 0.1
+  },
+  "triangles": 276,
+  "materials": [
+   "wood"
+  ],
+  "collisionAdvice": "Thin box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "wood-fence wood fence 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 5,
+     "y": 1.6,
+     "z": 0.14
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "guardrail",
+  "name": "Guardrail, 8 m",
+  "category": "fencing",
+  "file": "exports/kit/guardrail.glb",
+  "note": "Underpass.",
+  "dimensions_m": {
+   "x": 8,
+   "y": 0.77,
+   "z": 0.19
+  },
+  "triangles": 60,
+  "materials": [
+   "steel"
+  ],
+  "collisionAdvice": "Thin box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "guardrail guardrail 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 8,
+     "y": 0.8,
+     "z": 0.2
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "cottonwood",
+  "name": "Cottonwood",
+  "category": "vegetation",
+  "file": "exports/kit/cottonwood.glb",
+  "note": "Seeded.",
+  "dimensions_m": {
+   "x": 6.261,
+   "y": 8.516,
+   "z": 8.415
+  },
+  "triangles": 250,
+  "materials": [
+   "wood",
+   "foliage"
+  ],
+  "collisionAdvice": "Trunk box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "cottonwood tree 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.6,
+     "y": 3,
+     "z": 0.6
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "spruce",
+  "name": "Blue spruce",
+  "category": "vegetation",
+  "file": "exports/kit/spruce.glb",
+  "note": "",
+  "dimensions_m": {
+   "x": 4.267,
+   "y": 9.2,
+   "z": 4.333
+  },
+  "triangles": 204,
+  "materials": [
+   "wood",
+   "foliage"
+  ],
+  "collisionAdvice": "Trunk box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "spruce spruce 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 0.6,
+     "y": 4,
+     "z": 0.6
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "juniper",
+  "name": "Juniper",
+  "category": "vegetation",
+  "file": "exports/kit/juniper.glb",
+  "note": "Foothill cover.",
+  "dimensions_m": {
+   "x": 2.846,
+   "y": 2.861,
+   "z": 2.68
+  },
+  "triangles": 76,
+  "materials": [
+   "wood",
+   "foliage"
+  ],
+  "collisionAdvice": "None.",
+  "collision": [],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "scrub",
+  "name": "Dry scrub",
+  "category": "vegetation",
+  "file": "exports/kit/scrub.glb",
+  "note": "Instance freely.",
+  "dimensions_m": {
+   "x": 1.466,
+   "y": 0.735,
+   "z": 1.28
+  },
+  "triangles": 28,
+  "materials": [
+   "foliage"
+  ],
+  "collisionAdvice": "None.",
+  "collision": [],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "grass-tuft",
+  "name": "Grass tuft",
+  "category": "vegetation",
+  "file": "exports/kit/grass-tuft.glb",
+  "note": "12 triangles.",
+  "dimensions_m": {
+   "x": 0.68,
+   "y": 0.473,
+   "z": 0.571
+  },
+  "triangles": 12,
+  "materials": [
+   "foliage"
+  ],
+  "collisionAdvice": "None.",
+  "collision": [],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "boulder",
+  "name": "Sandstone boulder",
+  "category": "vegetation",
+  "file": "exports/kit/boulder.glb",
+  "note": "Seeded.",
+  "dimensions_m": {
+   "x": 3.454,
+   "y": 2.186,
+   "z": 3.588
+  },
+  "triangles": 35,
+  "materials": [
+   "rock"
+  ],
+  "collisionAdvice": "Box if scale > 0.8.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "boulder boulder 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 2.4,
+     "y": 1.44,
+     "z": 2.4
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "stair-tower",
+  "name": "Switchback stair tower",
+  "category": "industrial",
+  "file": "exports/kit/stair-tower.glb",
+  "note": "4 m per flight.",
+  "dimensions_m": {
+   "x": 5.1,
+   "y": 17.596,
+   "z": 8.9
+  },
+  "triangles": 2296,
+  "materials": [
+   "steel",
+   "rust",
+   "paint"
+  ],
+  "collisionAdvice": "Thin tread boxes, landings, side guards.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "stair-tower tower column 0",
+    "material": "concrete",
+    "position": {
+     "x": -2.4,
+     "y": 0,
+     "z": -4.3
+    },
+    "size": {
+     "x": 0.3,
+     "y": 17.1,
+     "z": 0.3
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower tower column 1",
+    "material": "concrete",
+    "position": {
+     "x": -2.4,
+     "y": 0,
+     "z": 4.3
+    },
+    "size": {
+     "x": 0.3,
+     "y": 17.1,
+     "z": 0.3
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower tower column 2",
+    "material": "concrete",
+    "position": {
+     "x": 2.4,
+     "y": 0,
+     "z": -4.3
+    },
+    "size": {
+     "x": 0.3,
+     "y": 17.1,
+     "z": 0.3
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower tower column 3",
+    "material": "concrete",
+    "position": {
+     "x": 2.4,
+     "y": 0,
+     "z": 4.3
+    },
+    "size": {
+     "x": 0.3,
+     "y": 17.1,
+     "z": 0.3
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 4",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 0.186,
+     "z": -2.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 5",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 0.471,
+     "z": -2.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 6",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 0.757,
+     "z": -1.8
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 7",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 1.043,
+     "z": -1.4
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 8",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 1.329,
+     "z": -1
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 9",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 1.614,
+     "z": -0.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 10",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 1.9,
+     "z": -0.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 11",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 2.186,
+     "z": 0.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 12",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 2.471,
+     "z": 0.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 13",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 2.757,
+     "z": 1
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 14",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 3.043,
+     "z": 1.4
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 15",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 3.329,
+     "z": 1.8
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 16",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 3.614,
+     "z": 2.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 17",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 3.9,
+     "z": 2.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 18",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 0.4,
+     "z": -2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 19",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 1.4,
+     "z": -0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 20",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 2.4,
+     "z": 0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 21",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 3.4,
+     "z": 2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 22",
+    "material": "concrete",
+    "position": {
+     "x": -0.07,
+     "y": 0.4,
+     "z": -2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 23",
+    "material": "concrete",
+    "position": {
+     "x": -0.07,
+     "y": 1.4,
+     "z": -0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 24",
+    "material": "concrete",
+    "position": {
+     "x": -0.07,
+     "y": 2.4,
+     "z": 0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 25",
+    "material": "concrete",
+    "position": {
+     "x": -0.07,
+     "y": 3.4,
+     "z": 2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower platform 26",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 3.78,
+     "z": 3.6
+    },
+    "size": {
+     "x": 4.6,
+     "y": 0.22,
+     "z": 1.6
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 27",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 4,
+     "z": 4.33
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 4.46
+    },
+    "yaw": 90
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 28",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 4,
+     "z": 3.6
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 1.46
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 29",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 4,
+     "z": 3.6
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 1.46
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 30",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 4.186,
+     "z": 2.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 31",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 4.471,
+     "z": 2.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 32",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 4.757,
+     "z": 1.8
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 33",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 5.043,
+     "z": 1.4
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 34",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 5.329,
+     "z": 1
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 35",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 5.614,
+     "z": 0.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 36",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 5.9,
+     "z": 0.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 37",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 6.186,
+     "z": -0.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 38",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 6.471,
+     "z": -0.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 39",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 6.757,
+     "z": -1
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 40",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 7.043,
+     "z": -1.4
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 41",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 7.329,
+     "z": -1.8
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 42",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 7.614,
+     "z": -2.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 43",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 7.9,
+     "z": -2.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 44",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 4.4,
+     "z": 2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 45",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 5.4,
+     "z": 0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 46",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 6.4,
+     "z": -0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 47",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 7.4,
+     "z": -2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 48",
+    "material": "concrete",
+    "position": {
+     "x": 0.07,
+     "y": 4.4,
+     "z": 2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 49",
+    "material": "concrete",
+    "position": {
+     "x": 0.07,
+     "y": 5.4,
+     "z": 0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 50",
+    "material": "concrete",
+    "position": {
+     "x": 0.07,
+     "y": 6.4,
+     "z": -0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 51",
+    "material": "concrete",
+    "position": {
+     "x": 0.07,
+     "y": 7.4,
+     "z": -2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower platform 52",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 7.78,
+     "z": -3.6
+    },
+    "size": {
+     "x": 4.6,
+     "y": 0.22,
+     "z": 1.6
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 53",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 8,
+     "z": -4.33
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 4.46
+    },
+    "yaw": 90
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 54",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 8,
+     "z": -3.6
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 1.46
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 55",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 8,
+     "z": -3.6
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 1.46
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 56",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 8.186,
+     "z": -2.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 57",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 8.471,
+     "z": -2.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 58",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 8.757,
+     "z": -1.8
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 59",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 9.043,
+     "z": -1.4
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 60",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 9.329,
+     "z": -1
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 61",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 9.614,
+     "z": -0.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 62",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 9.9,
+     "z": -0.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 63",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 10.186,
+     "z": 0.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 64",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 10.471,
+     "z": 0.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 65",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 10.757,
+     "z": 1
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 66",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 11.043,
+     "z": 1.4
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 67",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 11.329,
+     "z": 1.8
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 68",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 11.614,
+     "z": 2.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 69",
+    "material": "concrete",
+    "position": {
+     "x": -1.15,
+     "y": 11.9,
+     "z": 2.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 70",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 8.4,
+     "z": -2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 71",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 9.4,
+     "z": -0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 72",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 10.4,
+     "z": 0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 73",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 11.4,
+     "z": 2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 74",
+    "material": "concrete",
+    "position": {
+     "x": -0.07,
+     "y": 8.4,
+     "z": -2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 75",
+    "material": "concrete",
+    "position": {
+     "x": -0.07,
+     "y": 9.4,
+     "z": -0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 76",
+    "material": "concrete",
+    "position": {
+     "x": -0.07,
+     "y": 10.4,
+     "z": 0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 77",
+    "material": "concrete",
+    "position": {
+     "x": -0.07,
+     "y": 11.4,
+     "z": 2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower platform 78",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 11.78,
+     "z": 3.6
+    },
+    "size": {
+     "x": 4.6,
+     "y": 0.22,
+     "z": 1.6
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 79",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 12,
+     "z": 4.33
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 4.46
+    },
+    "yaw": 90
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 80",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 12,
+     "z": 3.6
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 1.46
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 81",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 12,
+     "z": 3.6
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 1.46
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 82",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 12.186,
+     "z": 2.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 83",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 12.471,
+     "z": 2.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 84",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 12.757,
+     "z": 1.8
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 85",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 13.043,
+     "z": 1.4
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 86",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 13.329,
+     "z": 1
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 87",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 13.614,
+     "z": 0.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 88",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 13.9,
+     "z": 0.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 89",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 14.186,
+     "z": -0.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 90",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 14.471,
+     "z": -0.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 91",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 14.757,
+     "z": -1
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 92",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 15.043,
+     "z": -1.4
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 93",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 15.329,
+     "z": -1.8
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 94",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 15.614,
+     "z": -2.2
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair tread 95",
+    "material": "concrete",
+    "position": {
+     "x": 1.15,
+     "y": 15.9,
+     "z": -2.6
+    },
+    "size": {
+     "x": 2,
+     "y": 0.1,
+     "z": 0.48
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 96",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 12.4,
+     "z": 2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 97",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 13.4,
+     "z": 0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 98",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 14.4,
+     "z": -0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 99",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 15.4,
+     "z": -2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 100",
+    "material": "concrete",
+    "position": {
+     "x": 0.07,
+     "y": 12.4,
+     "z": 2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 101",
+    "material": "concrete",
+    "position": {
+     "x": 0.07,
+     "y": 13.4,
+     "z": 0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 102",
+    "material": "concrete",
+    "position": {
+     "x": 0.07,
+     "y": 14.4,
+     "z": -0.7
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower stair guard 103",
+    "material": "concrete",
+    "position": {
+     "x": 0.07,
+     "y": 15.4,
+     "z": -2.1
+    },
+    "size": {
+     "x": 0.08,
+     "y": 2,
+     "z": 1.4
+    },
+    "yaw": 180
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower platform 104",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 15.78,
+     "z": -3.6
+    },
+    "size": {
+     "x": 4.6,
+     "y": 0.22,
+     "z": 1.6
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 105",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 16,
+     "z": -4.33
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 4.46
+    },
+    "yaw": 90
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 106",
+    "material": "concrete",
+    "position": {
+     "x": 2.23,
+     "y": 16,
+     "z": -3.6
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 1.46
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "stair-tower rail 107",
+    "material": "concrete",
+    "position": {
+     "x": -2.23,
+     "y": 16,
+     "z": -3.6
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 1.46
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "catwalk",
+  "name": "Catwalk, 10 m",
+  "category": "industrial",
+  "file": "exports/kit/catwalk.glb",
+  "note": "Grated deck with rails.",
+  "dimensions_m": {
+   "x": 2.14,
+   "y": 1.5,
+   "z": 10.07
+  },
+  "triangles": 300,
+  "materials": [
+   "steel",
+   "rust",
+   "paint"
+  ],
+  "collisionAdvice": "Deck plus rail boxes.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "catwalk catwalk 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 2.82,
+     "z": 0
+    },
+    "size": {
+     "x": 2,
+     "y": 0.18,
+     "z": 10
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "catwalk rail 1",
+    "material": "concrete",
+    "position": {
+     "x": -0.94,
+     "y": 3,
+     "z": 0
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 10
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "catwalk rail 2",
+    "material": "concrete",
+    "position": {
+     "x": 0.94,
+     "y": 3,
+     "z": 0
+    },
+    "size": {
+     "x": 0.1,
+     "y": 1.1,
+     "z": 10
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "conveyor",
+  "name": "Inclined conveyor gallery",
+  "category": "industrial",
+  "file": "exports/kit/conveyor.glb",
+  "note": "Any two points.",
+  "dimensions_m": {
+   "x": 41.338,
+   "y": 29.087,
+   "z": 8.367
+  },
+  "triangles": 456,
+  "materials": [
+   "corrugated",
+   "steel"
+  ],
+  "collisionAdvice": "Decorative; add ramps if walkable.",
+  "collision": [],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "smokestack",
+  "name": "Banded smokestack",
+  "category": "industrial",
+  "file": "exports/kit/smokestack.glb",
+  "note": "Radius, height, platforms.",
+  "dimensions_m": {
+   "x": 12.557,
+   "y": 72.2,
+   "z": 12.557
+  },
+  "triangles": 3660,
+  "materials": [
+   "concrete",
+   "brick",
+   "steel",
+   "stucco",
+   "rust",
+   "coal",
+   "paint",
+   "glowRed"
+  ],
+  "collisionAdvice": "One box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "smokestack stack 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 8.5,
+     "y": 70,
+     "z": 8.5
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "cyclone",
+  "name": "Cyclone separator",
+  "category": "industrial",
+  "file": "exports/kit/cyclone.glb",
+  "note": "",
+  "dimensions_m": {
+   "x": 13.121,
+   "y": 34.634,
+   "z": 8.208
+  },
+  "triangles": 568,
+  "materials": [
+   "steel",
+   "corrugated",
+   "rust"
+  ],
+  "collisionAdvice": "Via support frame.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "cyclone column 0",
+    "material": "concrete",
+    "position": {
+     "x": -3.5,
+     "y": 0,
+     "z": -3.5
+    },
+    "size": {
+     "x": 0.35,
+     "y": 14,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "cyclone column 1",
+    "material": "concrete",
+    "position": {
+     "x": 3.5,
+     "y": 0,
+     "z": -3.5
+    },
+    "size": {
+     "x": 0.35,
+     "y": 14,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "cyclone column 2",
+    "material": "concrete",
+    "position": {
+     "x": 3.5,
+     "y": 0,
+     "z": 3.5
+    },
+    "size": {
+     "x": 0.35,
+     "y": 14,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "cyclone column 3",
+    "material": "concrete",
+    "position": {
+     "x": -3.5,
+     "y": 0,
+     "z": 3.5
+    },
+    "size": {
+     "x": 0.35,
+     "y": 14,
+     "z": 0.35
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "pipe-rack",
+  "name": "Pipe rack, 27 m",
+  "category": "industrial",
+  "file": "exports/kit/pipe-rack.glb",
+  "note": "2–5 lines.",
+  "dimensions_m": {
+   "x": 5.6,
+   "y": 9.035,
+   "z": 27.35
+  },
+  "triangles": 384,
+  "materials": [
+   "steel",
+   "paint"
+  ],
+  "collisionAdvice": "Columns.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "pipe-rack rack column 0",
+    "material": "concrete",
+    "position": {
+     "x": -2.6,
+     "y": 0,
+     "z": -13
+    },
+    "size": {
+     "x": 0.35,
+     "y": 8,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "pipe-rack rack column 1",
+    "material": "concrete",
+    "position": {
+     "x": 2.6,
+     "y": 0,
+     "z": -13
+    },
+    "size": {
+     "x": 0.35,
+     "y": 8,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "pipe-rack rack column 2",
+    "material": "concrete",
+    "position": {
+     "x": -2.6,
+     "y": 0,
+     "z": -4
+    },
+    "size": {
+     "x": 0.35,
+     "y": 8,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "pipe-rack rack column 3",
+    "material": "concrete",
+    "position": {
+     "x": 2.6,
+     "y": 0,
+     "z": -4
+    },
+    "size": {
+     "x": 0.35,
+     "y": 8,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "pipe-rack rack column 4",
+    "material": "concrete",
+    "position": {
+     "x": -2.6,
+     "y": 0,
+     "z": 5
+    },
+    "size": {
+     "x": 0.35,
+     "y": 8,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "pipe-rack rack column 5",
+    "material": "concrete",
+    "position": {
+     "x": 2.6,
+     "y": 0,
+     "z": 5
+    },
+    "size": {
+     "x": 0.35,
+     "y": 8,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "pipe-rack rack column 6",
+    "material": "concrete",
+    "position": {
+     "x": -2.6,
+     "y": 0,
+     "z": 14
+    },
+    "size": {
+     "x": 0.35,
+     "y": 8,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "pipe-rack rack column 7",
+    "material": "concrete",
+    "position": {
+     "x": 2.6,
+     "y": 0,
+     "z": 14
+    },
+    "size": {
+     "x": 0.35,
+     "y": 8,
+     "z": 0.35
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "loading-hopper",
+  "name": "Loading hopper",
+  "category": "industrial",
+  "file": "exports/kit/loading-hopper.glb",
+  "note": "Drive-under.",
+  "dimensions_m": {
+   "x": 10.1,
+   "y": 18.055,
+   "z": 10.3
+  },
+  "triangles": 402,
+  "materials": [
+   "steel",
+   "rust",
+   "corrugated",
+   "stripe"
+  ],
+  "collisionAdvice": "Columns.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "loading-hopper column 0",
+    "material": "concrete",
+    "position": {
+     "x": -4.5,
+     "y": 0,
+     "z": -4.5
+    },
+    "size": {
+     "x": 0.35,
+     "y": 9,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "loading-hopper column 1",
+    "material": "concrete",
+    "position": {
+     "x": 4.5,
+     "y": 0,
+     "z": -4.5
+    },
+    "size": {
+     "x": 0.35,
+     "y": 9,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "loading-hopper column 2",
+    "material": "concrete",
+    "position": {
+     "x": 4.5,
+     "y": 0,
+     "z": 4.5
+    },
+    "size": {
+     "x": 0.35,
+     "y": 9,
+     "z": 0.35
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "loading-hopper column 3",
+    "material": "concrete",
+    "position": {
+     "x": -4.5,
+     "y": 0,
+     "z": 4.5
+    },
+    "size": {
+     "x": 0.35,
+     "y": 9,
+     "z": 0.35
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "generator-set",
+  "name": "Generator set with flywheel",
+  "category": "industrial",
+  "file": "exports/kit/generator-set.glb",
+  "note": "Cyan gauge.",
+  "dimensions_m": {
+   "x": 9,
+   "y": 4.12,
+   "z": 4.724
+  },
+  "triangles": 932,
+  "materials": [
+   "concrete",
+   "paint",
+   "steel",
+   "glowCyan"
+  ],
+  "collisionAdvice": "Base and body.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "generator-set genset base 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 9,
+     "y": 0.6,
+     "z": 4.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "generator-set genset 1",
+    "material": "concrete",
+    "position": {
+     "x": -0.4,
+     "y": 0.6,
+     "z": 0
+    },
+    "size": {
+     "x": 8,
+     "y": 3.2,
+     "z": 3.6
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "transformer",
+  "name": "Yard transformer",
+  "category": "industrial",
+  "file": "exports/kit/transformer.glb",
+  "note": "",
+  "dimensions_m": {
+   "x": 4,
+   "y": 4.9,
+   "z": 3.4
+  },
+  "triangles": 792,
+  "materials": [
+   "concrete",
+   "paint",
+   "steel"
+  ],
+  "collisionAdvice": "Pad and body.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "transformer xfmr 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 4,
+     "y": 0.5,
+     "z": 3.4
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "transformer xfmr body 1",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0.5,
+     "z": 0
+    },
+    "size": {
+     "x": 3,
+     "y": 2.8,
+     "z": 2
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "boiler-drum",
+  "name": "Boiler drum",
+  "category": "industrial",
+  "file": "exports/kit/boiler-drum.glb",
+  "note": "Any length/radius.",
+  "dimensions_m": {
+   "x": 14,
+   "y": 5.554,
+   "z": 4.708
+  },
+  "triangles": 248,
+  "materials": [
+   "rust",
+   "steel",
+   "concrete"
+  ],
+  "collisionAdvice": "Saddles and drum.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "boiler-drum saddle 0",
+    "material": "concrete",
+    "position": {
+     "x": -4.48,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 1.2,
+     "y": 1.88,
+     "z": 3.74
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "boiler-drum saddle 1",
+    "material": "concrete",
+    "position": {
+     "x": 4.48,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 1.2,
+     "y": 1.88,
+     "z": 3.74
+    },
+    "yaw": 0
+   },
+   {
+    "kind": "box",
+    "name": "boiler-drum boiler drum 2",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 1,
+     "z": 0
+    },
+    "size": {
+     "x": 14,
+     "y": 4.18,
+     "z": 3.96
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "sheave-wheel",
+  "name": "Headframe sheave wheel",
+  "category": "industrial",
+  "file": "exports/kit/sheave-wheel.glb",
+  "note": "Also the Station No. 7 emblem.",
+  "dimensions_m": {
+   "x": 8.514,
+   "y": 8.514,
+   "z": 1.12
+  },
+  "triangles": 588,
+  "materials": [
+   "steel"
+  ],
+  "collisionAdvice": "None.",
+  "collision": [],
+  "status": "awaiting-review"
+ },
+ {
+  "id": "propane-tank",
+  "name": "Horizontal tank",
+  "category": "industrial",
+  "file": "exports/kit/propane-tank.glb",
+  "note": "CO-10 drop-in reference.",
+  "dimensions_m": {
+   "x": 6.66,
+   "y": 2.872,
+   "z": 2.2
+  },
+  "triangles": 108,
+  "materials": [
+   "concrete",
+   "paint"
+  ],
+  "collisionAdvice": "One box.",
+  "collision": [
+   {
+    "kind": "box",
+    "name": "propane-tank tank 0",
+    "material": "concrete",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "size": {
+     "x": 7.1,
+     "y": 2.9,
+     "z": 2.2
+    },
+    "yaw": 0
+   }
+  ],
+  "status": "awaiting-review"
+ }
+]

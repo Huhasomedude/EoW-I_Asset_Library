@@ -1,0 +1,288 @@
+{
+ "units": "metres",
+ "engineSpace": "+X east, +Y up, +Z north (Babylon left-handed)",
+ "zones": [
+  {
+   "id": "terrain",
+   "file": "exports/zones/terrain.glb",
+   "triangles": 200000,
+   "materials": [
+    "ground"
+   ],
+   "boundsMin": [
+    -1500,
+    -7.046,
+    -950
+   ],
+   "boundsMax": [
+    1300,
+    45.98,
+    800
+   ],
+   "collisionSolids": 0
+  },
+  {
+   "id": "approach",
+   "file": "exports/zones/approach.glb",
+   "triangles": 180944,
+   "materials": [
+    "asphalt",
+    "gravel",
+    "paint",
+    "wood",
+    "rust",
+    "steel",
+    "coal",
+    "concrete",
+    "ground",
+    "glowRed",
+    "stucco",
+    "roof",
+    "glass",
+    "corrugated",
+    "chainlink",
+    "brick",
+    "foliage",
+    "siding",
+    "glowAmber"
+   ],
+   "boundsMin": [
+    -38.963,
+    -4.645,
+    -649.187
+   ],
+   "boundsMax": [
+    1092.556,
+    39.3,
+    766.554
+   ],
+   "collisionSolids": 471
+  },
+  {
+   "id": "downtown",
+   "file": "exports/zones/downtown.glb",
+   "triangles": 181140,
+   "materials": [
+    "asphalt",
+    "gravel",
+    "paint",
+    "concrete",
+    "wood",
+    "rust",
+    "steel",
+    "glowRed",
+    "sandstone",
+    "roof",
+    "glass",
+    "brick",
+    "stucco",
+    "glowAmber",
+    "corrugated",
+    "siding",
+    "chainlink",
+    "foliage"
+   ],
+   "boundsMin": [
+    -238.256,
+    -0.122,
+    -295.482
+   ],
+   "boundsMax": [
+    280.143,
+    22.8,
+    314.986
+   ],
+   "collisionSolids": 472
+  },
+  {
+   "id": "residential",
+   "file": "exports/zones/residential.glb",
+   "triangles": 254658,
+   "materials": [
+    "asphalt",
+    "gravel",
+    "paint",
+    "concrete",
+    "wood",
+    "rust",
+    "steel",
+    "glowAmber",
+    "siding",
+    "roof",
+    "brick",
+    "glass",
+    "foliage",
+    "stucco",
+    "glowRed",
+    "sandstone",
+    "chainlink"
+   ],
+   "boundsMin": [
+    -1143.881,
+    -5.661,
+    -647.696
+   ],
+   "boundsMax": [
+    287.462,
+    33.099,
+    595.894
+   ],
+   "collisionSolids": 689
+  },
+  {
+   "id": "lizard_hill",
+   "file": "exports/zones/lizard_hill.glb",
+   "triangles": 61966,
+   "materials": [
+    "asphalt",
+    "gravel",
+    "paint",
+    "wood",
+    "rust",
+    "steel",
+    "concrete",
+    "siding",
+    "glass",
+    "roof",
+    "brick",
+    "glowRed",
+    "foliage",
+    "glowAmber",
+    "rock",
+    "chainlink"
+   ],
+   "boundsMin": [
+    -1143.899,
+    -4.472,
+    -651.92
+   ],
+   "boundsMax": [
+    49.904,
+    57.589,
+    -17.311
+   ],
+   "collisionSolids": 285
+  },
+  {
+   "id": "power_plant",
+   "file": "exports/zones/power_plant.glb",
+   "triangles": 83654,
+   "materials": [
+    "brick",
+    "corrugated",
+    "concrete",
+    "glowAmber",
+    "paint",
+    "glass",
+    "steel",
+    "stripe",
+    "rust",
+    "stucco",
+    "coal",
+    "glowRed",
+    "chainlink",
+    "glowCyan",
+    "gravel",
+    "wood"
+   ],
+   "boundsMin": [
+    -901.047,
+    -0.372,
+    -540.519
+   ],
+   "boundsMax": [
+    -602.387,
+    172.981,
+    -231.334
+   ],
+   "collisionSolids": 1513
+  },
+  {
+   "id": "secret_hatch",
+   "file": "exports/zones/secret_hatch.glb",
+   "triangles": 168,
+   "materials": [
+    "rust",
+    "steel",
+    "glowCyan"
+   ],
+   "boundsMin": [
+    -823.303,
+    140,
+    -351.031
+   ],
+   "boundsMax": [
+    -822.564,
+    142.9,
+    -348.184
+   ],
+   "collisionSolids": 1
+  },
+  {
+   "id": "mine",
+   "file": "exports/zones/mine.glb",
+   "triangles": 4732,
+   "materials": [
+    "rock",
+    "wood",
+    "glowCyan",
+    "glowAmber",
+    "steel",
+    "gravel",
+    "rust",
+    "crystal",
+    "stripe"
+   ],
+   "boundsMin": [
+    -864.14,
+    -122,
+    -401.302
+   ],
+   "boundsMax": [
+    -768.116,
+    0,
+    -299.04
+   ],
+   "collisionSolids": 23
+  },
+  {
+   "id": "skyline_proxy",
+   "file": "exports/zones/skyline_proxy.glb",
+   "triangles": 792,
+   "materials": [
+    "paint",
+    "steel"
+   ],
+   "boundsMin": [
+    -825.07,
+    0,
+    -474.329
+   ],
+   "boundsMax": [
+    -667.946,
+    172.981,
+    -323.421
+   ],
+   "collisionSolids": 0
+  },
+  {
+   "id": "vista_spanish_peaks",
+   "file": "exports/zones/vista_spanish_peaks.glb",
+   "triangles": 15082,
+   "materials": [
+    "haze"
+   ],
+   "boundsMin": [
+    -9000,
+    -20,
+    -9000
+   ],
+   "boundsMax": [
+    9000,
+    740,
+    9000
+   ],
+   "collisionSolids": 0
+  }
+ ]
+}
